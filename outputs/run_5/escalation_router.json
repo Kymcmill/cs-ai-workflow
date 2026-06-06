@@ -1,0 +1,94 @@
+{
+  "routings": [
+    {
+      "source": "support_ticket",
+      "source_id": "T001",
+      "account_id": "A008",
+      "account_name": "Harbor Insurance",
+      "destination": "Executive Sponsor",
+      "urgency": "URGENT",
+      "reason": "Enterprise account 6 weeks pre-renewal with critical health decline (66\u219248), blocked SSO implementation, detractor NPS, and executive frustration requiring immediate strategic intervention and renewal risk mitigation."
+    },
+    {
+      "source": "support_ticket",
+      "source_id": "T002",
+      "account_id": "A002",
+      "account_name": "BrightPath Logistics",
+      "destination": "Support Engineering",
+      "urgency": "URGENT",
+      "reason": "Recurring integration sync failures causing enterprise customer deterioration with renewal in 2 months\u2014requires immediate technical investigation and root-cause analysis to prevent churn."
+    },
+    {
+      "source": "support_ticket",
+      "source_id": "T003",
+      "account_id": "A014",
+      "account_name": "Northstar Travel",
+      "destination": "Support Engineering",
+      "urgency": "URGENT",
+      "reason": "Mobile onboarding blocker with confirmed user impact blocking adoption; renewal at risk in 27 days with health score at 52 requires immediate technical diagnosis and resolution."
+    },
+    {
+      "source": "support_ticket",
+      "source_id": "T004",
+      "account_id": "A010",
+      "account_name": "Juniper Manufacturing",
+      "destination": "CSM Manager",
+      "urgency": "HIGH",
+      "reason": "At-risk account with 16% user drop, declining health score (63\u219258), and critical NPS (5) requires immediate CSM team oversight to diagnose disengagement and stabilize adoption before renewal risk materializes in 16 months."
+    },
+    {
+      "source": "support_ticket",
+      "source_id": "T006",
+      "account_id": "A017",
+      "account_name": "Quartz Media",
+      "destination": "CSM Manager",
+      "urgency": "URGENT",
+      "reason": "Health score collapsed 18pts to 46, active users down 24%, key feature usage down 57%, NPS=2, renewal at risk in 3 months\u2014requires immediate CSM leadership oversight and stakeholder engagement to prevent churn."
+    },
+    {
+      "source": "support_ticket",
+      "source_id": "T007",
+      "account_id": "A005",
+      "account_name": "Evergreen Finance",
+      "destination": "CSM Manager",
+      "urgency": "URGENT",
+      "reason": "Executive renewal request with <45 days to renewal, declining health/engagement metrics, and immediate CSM intervention needed to stabilize at-risk account before May 28th renewal date"
+    },
+    {
+      "source": "support_ticket",
+      "source_id": "T008",
+      "account_id": "A004",
+      "account_name": "DeltaEd Services",
+      "destination": "CSM Manager",
+      "urgency": "URGENT",
+      "reason": "Champion departure with 19-point health score drop and 40% user decline requires immediate CSM oversight to stabilize account and prevent churn risk before renewal window closes"
+    },
+    {
+      "source": "support_ticket",
+      "source_id": "T009",
+      "account_id": "A015",
+      "account_name": "Orchid Telecom",
+      "destination": "Product",
+      "urgency": "HIGH",
+      "reason": "Enterprise account with strategic integration dependency and roadmap gap creating renewal risk; Product alignment needed to address specific integration timelines and capabilities blocking customer planning."
+    },
+    {
+      "source": "support_ticket",
+      "source_id": "T010",
+      "account_id": "A001",
+      "account_name": "Acme Retail",
+      "destination": "Renewals / Account Exec",
+      "urgency": "URGENT",
+      "reason": "$42K renewal at-risk in 3 months with 23% user decline, detractor NPS, and reporting adoption crisis threatening engagement"
+    },
+    {
+      "source": "support_ticket",
+      "source_id": "T011",
+      "account_id": "A006",
+      "account_name": "Futura Robotics",
+      "destination": "Renewals / Account Exec",
+      "urgency": "MEDIUM",
+      "reason": "Expansion signal from healthy mid-market account with clear upsell opportunity for premium automation tier upgrade"
+    }
+  ]
+}

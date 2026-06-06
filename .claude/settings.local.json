@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(claude-api)",
+      "Bash(python3 -c \"import json;d=json.load\\(open\\('outputs/account_review.json'\\)\\);print\\(json.dumps\\(d['assessments'][0],indent=2\\)\\);print\\('count:',len\\(d['assessments']\\)\\)\")",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 main.py)",
+      "Bash(python3 -c \"import json;d=json.load\\(open\\('outputs/account_review.json'\\)\\);print\\('count:',len\\(d['assessments']\\)\\);print\\(json.dumps\\(d['assessments'][0],indent=2\\)[:600]\\)\")",
+      "Bash(python3 -c \"import json;d=json.load\\(open\\('outputs/issue_handler.json'\\)\\);r=[h for h in d['handled'] if h['draft_response']][0];print\\('ticket',r['ticket_id'],'sev',r['triage']['severity']\\);print\\(r['draft_response'][:400]\\)\")",
+      "Bash(python3 -c \"import json;d=json.load\\(open\\('outputs/escalation_router.json'\\)\\);print\\('count:',len\\(d['routings']\\)\\);[print\\(x['source_id'],'->',x['destination'],x['urgency']\\) for x in d['routings']]\")",
+      "Bash(python3 -c \"import json;d=json.load\\(open\\('outputs/intervention_planner.json'\\)\\);print\\('plans:',len\\(d['plans']\\)\\);print\\([p['account_id']+':'+p['priority'] for p in d['plans']]\\)\")",
+      "Bash(python3 -m py_compile main.py workflow/evaluator.py workflow/__init__.py)",
+      "Bash(python3 -c \"from workflow import evaluator; print\\('evaluator import OK'\\)\")",
+      "Bash(python3 -c \"import json;d=json.load\\(open\\('outputs/run_1/account_review.json'\\)\\);a=[x for x in d['assessments'] if x['account_id']=='A008'][0];print\\(json.dumps\\(a,indent=2\\)\\)\")",
+      "Bash(RUN_OUTPUT_DIR=\"outputs/run_1\" python3 main.py)",
+      "Bash(echo \"===== run_1 rebuild EXIT $? $\\(date +%H:%M:%S\\) =====\")"
+    ]
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "reviews": [
+    {
+      "output_id": "O001",
+      "account_id": "A008",
+      "output_type": "Executive update draft",
+      "standards_evaluated": [
+        {
+          "standard_id": "QS001",
+          "standard_name": "Customer-specific context",
+          "verdict": "FAIL",
+          "comment": "The draft contains zero account-specific context. It does not name the account, reference the history of the SSO issue, mention when it started, or tie the update to any customer goal or milestone. It could apply to any customer with any issue."
+        },
+        {
+          "standard_id": "QS002",
+          "standard_name": "Actionability",
+          "verdict": "FAIL",
+          "comment": "'Will update you soon' is not actionable. There is no defined next step, no named owner, no timeline, and no recovery plan outlined. The intended customer action is to set a recovery plan, but none exists in the draft."
+        },
+        {
+          "standard_id": "QS003",
+          "standard_name": "Risk accuracy",
+          "verdict": "FAIL",
+          "comment": "No risks are identified or acknowledged. An SSO outage affecting an executive sponsor carries material sentiment and potentially renewal/churn risk. The draft ignores this entirely, giving the executive no sense of business impact or urgency."
+        },
+        {
+          "standard_id": "QS005",
+          "standard_name": "Escalation judgment",
+          "verdict": "NEEDS_WORK",
+          "comment": "The draft does not indicate whether the issue has been escalated to engineering, security, or a specialist team, which is expected for an SSO (authentication/security) incident affecting an executive. Escalation status should be explicitly stated."
+        }
+      ],
+      "overall": "REJECT",
+      "gaps": [
+        "No account name, issue history, or customer goal referenced",
+        "No concrete next steps, named owner, or committed timeline",
+        "No acknowledgment of business impact or associated risks (e.g., productivity loss, security exposure, renewal sentiment)",
+        "Escalation status to specialist team (engineering/security) not mentioned",
+        "Recovery plan promised in intended action is entirely absent from the draft"
+      ],
+      "suggested_revision": "Subject: SSO Issue Update \u2013 [Account Name] | Active Investigation & Next Steps\n\nHi [Executive Sponsor Name],\n\nI want to give you a direct update on the SSO login issue your team has been experiencing since [date/time]. I recognize this is blocking [X users / the onboarding rollout / a specific workflow], and I want to be transparent about where we stand and what happens next.\n\n**Current status:** Our engineering team was engaged at [time] and has isolated the issue to [brief description, e.g., a misconfiguration in the SAML assertion mapping]. A fix is actively in progress.\n\n**Next steps and owners:**\n1. Engineering to deploy the targeted fix by [specific date/time] \u2013 Owner: [Engineer Name or Team]\n2. [CSM Name] to confirm full login restoration with your IT lead, [Contact Name], within 1 hour of deployment\n3. Post-resolution root-cause summary to be shared with you by [date] \u2013 Owner: [CSM Name]\n\n**Business impact acknowledgment:** We understand this disruption is affecting [team/workflow] and takes priority. If there are specific users or sessions that are most critical to restore first, please let us know and we will prioritize accordingly.\n\n**Escalation:** This has been escalated to our senior engineering and security teams given the authentication-layer nature of the issue.\n\nI will send a confirmed update by [specific time today] regardless of resolution status. Please feel free to reach me directly at [phone/email].\n\nThank you for your patience \u2013 resolving this is our top priority right now.\n\n[CSM Name]"
+    },
+    {
+      "output_id": "O002",
+      "account_id": "A005",
+      "output_type": "Renewal summary",
+      "standards_evaluated": [
+        {
+          "standard_id": "QS001",
+          "standard_name": "Customer-specific context",
+          "verdict": "FAIL",
+          "comment": "The draft contains zero account-specific details \u2014 no account name, no actual usage metrics, no recent milestones or history, and no reference to any customer goal. 'Used the product a lot' is a placeholder, not context."
+        },
+        {
+          "standard_id": "QS002",
+          "standard_name": "Actionability",
+          "verdict": "FAIL",
+          "comment": "There are no concrete next steps, no owner identified, and no timing mentioned. 'Renewal makes sense' is a vague conclusion, not an actionable directive for either the CSM or the customer."
+        },
+        {
+          "standard_id": "QS004",
+          "standard_name": "Tone and clarity",
+          "verdict": "NEEDS_WORK",
+          "comment": "The tone is overly casual ('a lot', 'we think') and unsuitable for a customer-facing renewal summary or a professional internal CSM document. Sentence structure is also too thin to convey credibility."
+        }
+      ],
+      "overall": "REJECT",
+      "gaps": [
+        "No account name, segment, or industry context",
+        "No specific usage data, adoption metrics, or feature utilization figures",
+        "No reference to customer-stated goals or success criteria from the year",
+        "No concrete next steps (e.g., schedule renewal call, send contract, confirm stakeholders)",
+        "No owner assigned to next steps and no target date or deadline",
+        "Casual language ('a lot', 'we think') undermines professionalism",
+        "No mention of value realized or ROI to support the renewal rationale"
+      ],
+      "suggested_revision": "Renewal Summary \u2014 Account: [Account Name] | Renewal Date: [Date]\n\nOver the past 12 months, [Account Name] has achieved strong platform adoption, reaching [X active users] across [Y teams] and completing [Z key workflows / feature milestones], directly supporting their stated goal of [customer goal, e.g., 'reducing onboarding time by 30%']. Usage has grown [N]% quarter-over-quarter, with particular depth in [top-used feature areas].\n\nGiven this demonstrated value and alignment with [Account Name]'s objectives for [next period goal], renewal is strongly recommended.\n\nNext Steps:\n1. [CSM Name] to schedule renewal review call with [Customer Sponsor] by [Date].\n2. Share this summary and updated ROI report in advance of the call.\n3. Loop in [AE Name] to align on commercial terms no later than [Date \u2014 e.g., 30 days before renewal].\n\nRisk flags to address before call: [any open support issues, underutilized seats, or stakeholder changes]."
+    },
+    {
+      "output_id": "O003",
+      "account_id": "A014",
+      "output_type": "Mobile adoption plan",
+      "standards_evaluated": [
+        {
+          "standard_id": "QS001",
+          "standard_name": "Customer-specific context",
+          "verdict": "FAIL",
+          "comment": "The draft contains zero account-specific context. There is no mention of account A014's current situation, onboarding history, mobile adoption rate, or renewal timeline. It reads as a completely generic troubleshooting prompt that could apply to any customer."
+        },
+        {
+          "standard_id": "QS002",
+          "standard_name": "Actionability",
+          "verdict": "FAIL",
+          "comment": "The single action ('ask users to try logging in again') is vague, has no owner assigned, no timeline, and no structured next steps. A mobile adoption plan should include specific milestones, responsible parties (CSM, IT admin, end users), and a sequence of actions leading to recovery before renewal."
+        },
+        {
+          "standard_id": "QS003",
+          "standard_name": "Risk accuracy",
+          "verdict": "FAIL",
+          "comment": "The draft does not identify or acknowledge the renewal risk tied to low mobile adoption. The intended customer action explicitly flags renewal recovery as the goal, yet no risk framing, urgency level, or consequence of inaction is mentioned anywhere in the draft."
+        }
+      ],
+      "overall": "REJECT",
+      "gaps": [
+        "No account-specific data referenced (adoption rate, number of affected users, time to renewal, onboarding history)",
+        "No structured action plan with owners, sequenced steps, or deadlines",
+        "No acknowledgment of churn or renewal risk despite renewal being the stated recovery goal",
+        "No escalation path or fallback if the login issue persists",
+        "Draft is a single troubleshooting sentence, not a mobile adoption plan"
+      ],
+      "suggested_revision": "Mobile Adoption Recovery Plan \u2013 Account A014\n\nSituation: Account A014 is currently experiencing a mobile onboarding blocker that is preventing end-user adoption ahead of their upcoming renewal. Immediate recovery is required to demonstrate value and reduce churn risk.\n\nRisk: HIGH \u2013 Low mobile adoption at renewal time is a material churn signal. If onboarding is not recovered within the next [X] days, the renewal conversation will lack evidence of platform stickiness, increasing likelihood of downsell or cancellation.\n\nRecovery Steps:\n1. [CSM \u2013 By EOD today] Reach out to A014's primary admin to confirm the scope of the login issue: how many users are affected, which device types/OS versions, and when the issue first appeared.\n2. [CSM + Support \u2013 Within 48 hours] Escalate to Tier 2 Support with session logs and device details. Set a resolution SLA of 48 hours given renewal proximity.\n3. [CSM \u2013 Within 3 days] Send affected users a step-by-step guided re-onboarding checklist (mobile app setup guide + SSO configuration if applicable).\n4. [CSM \u2013 Weekly until renewal] Track mobile login success rate via product analytics; share progress with A014 stakeholder in weekly check-in.\n5. [CSM \u2013 2 weeks before renewal] If adoption has not reached [target %], schedule an executive sponsor call to address gaps and present a remediation roadmap.\n\nSuccess Criteria: All invited users successfully complete mobile onboarding and log in at least once before the renewal date."
+    },
+    {
+      "output_id": "O004",
+      "account_id": "A017",
+      "output_type": "Reactivation email",
+      "standards_evaluated": [
+        {
+          "standard_id": "QS001",
+          "standard_name": "Customer-specific context",
+          "verdict": "FAIL",
+          "comment": "The draft contains zero account-specific context. It does not reference the account's name, their usage situation, recent history, what they were trying to achieve, or any relevant goal. It is entirely generic."
+        },
+        {
+          "standard_id": "QS002",
+          "standard_name": "Actionability",
+          "verdict": "FAIL",
+          "comment": "'Do you want to meet sometime?' is not a concrete next step. There is no proposed date/time, no meeting link, no owner identified, and no stated purpose for the meeting. It gives the recipient nothing actionable to act on."
+        },
+        {
+          "standard_id": "QS006",
+          "standard_name": "Follow-up continuity",
+          "verdict": "FAIL",
+          "comment": "There is no reference to any prior conversation, commitment, or unresolved follow-up item. For a reactivation email on a low-usage account with no champion, some prior context almost certainly exists and is entirely ignored."
+        }
+      ],
+      "overall": "REJECT",
+      "gaps": [
+        "No account name, industry, or any identifying context included",
+        "No reference to what the customer was trying to accomplish (their goal)",
+        "No mention of recent usage data or the specific drop-off that prompted outreach",
+        "No concrete call-to-action: missing proposed meeting date, calendar link, or response deadline",
+        "No owner or clear next step assigned",
+        "No reference to any prior conversations, trials, onboarding commitments, or unresolved items",
+        "Tone is passive and vague; offers no value proposition for re-engaging"
+      ],
+      "suggested_revision": "Subject: Quick check-in on [Company Name]'s goals with [Product Name]\n\nHi [Contact Name],\n\nI noticed that [Company Name]'s usage of [Product Name] has dropped significantly over the past [X weeks/months] \u2014 the team last logged in around [date], and activity on [key feature] has been minimal since then.\n\nI know when we last spoke in [month], your team was focused on [specific goal, e.g., reducing onboarding time for new hires]. I want to make sure we are still helping you move toward that outcome and understand if anything has changed or gotten in the way.\n\nI'd like to set up a 20-minute call this week or next to hear what's been going on and explore whether there's a way we can better support [Company Name] right now. Here are two options \u2014 please feel free to book directly:\n\n\u2022 [Day, Date, Time + calendar link]\n\u2022 [Day, Date, Time + calendar link]\n\nIf neither works, just reply and I'll find a time that does. I'll follow up again on [specific follow-up date] if I haven't heard back.\n\nLooking forward to reconnecting.\n\n[Your Name]\n[Title] | [Company]"
+    },
+    {
+      "output_id": "O005",
+      "account_id": "A003",
+      "output_type": "Expansion plan",
+      "standards_evaluated": [
+        {
+          "standard_id": "QS002",
+          "standard_name": "Actionability",
+          "verdict": "FAIL",
+          "comment": "The draft mentions three phases (training, admin setup, success metrics) but provides zero concrete next steps, no owners, no timelines, and no milestones. It is entirely generic and gives neither the CSM nor the customer anything actionable to execute against."
+        },
+        {
+          "standard_id": "QS004",
+          "standard_name": "Tone and clarity",
+          "verdict": "NEEDS_WORK",
+          "comment": "The single sentence is overly terse to the point of being uninformative, which undermines clarity. While the tone is professional, a one-line expansion plan is not suitable for customer-facing use and does not communicate enough to be useful internally either."
+        }
+      ],
+      "overall": "REJECT",
+      "gaps": [
+        "No concrete next steps defined for any of the three phases",
+        "No owners assigned (e.g., CSM, customer admin, IT lead)",
+        "No timing or target dates for each phase",
+        "No success metrics defined or referenced specifically",
+        "Draft is too brief to be usable as an expansion plan in any context",
+        "Intended customer action ('Support analytics-team expansion') is not translated into tangible deliverables"
+      ],
+      "suggested_revision": "Analytics Team Expansion Plan \u2013 Account A003\n\nPhase 1: Admin Setup (Week 1\u20132)\n\u2022 Action: Customer IT admin configures analytics team workspace and user permissions in the platform.\n\u2022 Owner: Customer IT Admin + CSM (Jane D.) to validate configuration.\n\u2022 Milestone: All analytics team members provisioned and able to log in by end of Week 2.\n\nPhase 2: Training (Week 3\u20134)\n\u2022 Action: CSM schedules two live training sessions (role-based: analyst users and dashboard admins).\n\u2022 Owner: CSM to facilitate; analytics team lead to coordinate attendee scheduling.\n\u2022 Milestone: 90% of analytics team completes training; recorded sessions shared for async review.\n\nPhase 3: Success Metrics & Review (Week 6)\n\u2022 Action: CSM and analytics team lead review agreed KPIs: weekly active users, reports generated, and time-to-insight benchmark.\n\u2022 Owner: CSM prepares metrics summary; analytics team lead reviews and signs off.\n\u2022 Milestone: Expansion deemed successful if \u226580% of analytics users are active and at least 5 recurring reports are in production by Week 6.\n\nNext Step: CSM to send calendar invites for Phase 1 kick-off by [DATE] and confirm IT admin contact by end of this week."
+    },
+    {
+      "output_id": "O006",
+      "account_id": "A010",
+      "output_type": "Internal risk note",
+      "standards_evaluated": [
+        {
+          "standard_id": "QS003",
+          "standard_name": "Risk accuracy",
+          "verdict": "NEEDS_WORK",
+          "comment": "The draft correctly identifies a material churn risk tied to broken reporting exports, but uses 'probably going to churn' without any supporting evidence (e.g., customer sentiment signals, contract timeline, escalation history). Risk statements in an internal note should be grounded in observable data, not speculation."
+        },
+        {
+          "standard_id": "QS004",
+          "standard_name": "Tone and clarity",
+          "verdict": "FAIL",
+          "comment": "The draft is neither concise nor professional. 'Probably going to churn unless fixed immediately' is alarmist and vague. An internal risk note requires structured, neutral language: what is broken, business impact, current status, and recommended action. The single sentence provides insufficient context for a manager to act."
+        },
+        {
+          "standard_id": "QS005",
+          "standard_name": "Escalation judgment",
+          "verdict": "NEEDS_WORK",
+          "comment": "The draft implies urgency ('immediately') but does not specify who should be escalated to, by when, or what the escalation path is. Escalation judgment requires naming the appropriate owner (e.g., engineering, product, support) and framing the severity with enough detail for the manager to validate whether immediate escalation is warranted."
+        }
+      ],
+      "overall": "REVISE",
+      "gaps": [
+        "No factual basis provided for the churn prediction (e.g., customer statement, NPS, renewal date proximity)",
+        "No description of the scope or nature of the reporting export issue (when it started, which exports, how many users affected)",
+        "No business impact statement tied to the customer's use case",
+        "No escalation path, owner, or recommended next action specified",
+        "Language is informal and alarmist rather than structured and professional"
+      ],
+      "suggested_revision": "**Internal Risk Note \u2013 Account A010**\n\n**Risk Level:** High\n**Risk Type:** Churn / Product Defect\n**Date:** [Date]\n**Prepared by:** [CSM Name]\n\n**Issue Summary:**\nThe customer's reporting export functionality is currently non-functional. [Specify: which export types, since when, and how many users are impacted.] This capability is central to the customer's [describe use case, e.g., weekly executive reporting workflow].\n\n**Churn Signal:**\n[Cite specific evidence, e.g.: 'Customer contact [Name] expressed frustration on [Date] call, stating the issue is blocking their end-of-month reporting cycle. Renewal is due in [X] weeks.']\n\n**Business Impact:**\nWithout a resolution, the customer cannot complete [specific workflow], which may erode trust and increase churn risk at renewal.\n\n**Escalation Recommendation:**\nEscalate to [Engineering/Support Tier 2] immediately with P[1/2] priority. CSM to follow up with the customer within 24 hours to acknowledge the issue and communicate an ETA.\n\n**Requested Manager Action:**\nPlease review and approve escalation path. CSM will schedule a customer check-in once a resolution timeline is confirmed."
+    },
+    {
+      "output_id": "O007",
+      "account_id": "A012",
+      "output_type": "Permissions guide response",
+      "standards_evaluated": [
+        {
+          "standard_id": "QS001",
+          "standard_name": "Customer-specific context",
+          "verdict": "FAIL",
+          "comment": "The draft contains zero account-specific context. There is no mention of account A012's current situation, any recent permissions issues or history, or what the customer is trying to achieve. 'Here is a general permissions guide' explicitly signals the opposite of customer-specific content."
+        },
+        {
+          "standard_id": "QS002",
+          "standard_name": "Actionability",
+          "verdict": "FAIL",
+          "comment": "The draft provides no concrete next steps, no owner (neither on the customer side nor the CSM side), no specific path to resolving the permissions questions, and no timing. 'Let us know if you have questions' is passive and generic, not actionable."
+        }
+      ],
+      "overall": "REJECT",
+      "gaps": [
+        "No reference to account A012's specific permissions issue, recent ticket history, or the repeated nature of the questions",
+        "No mention of the customer's goal or what they are trying to accomplish with permissions",
+        "No concrete steps outlined (e.g., which settings to check, which roles to assign)",
+        "No owner assigned for each step (customer admin, CSM, support engineer, etc.)",
+        "No timing or deadline indicated for resolution or follow-up",
+        "Closing line is a passive placeholder rather than a directed call to action"
+      ],
+      "suggested_revision": "Hi [Customer Name],\n\nI reviewed your account (A012) and I can see you've submitted multiple permissions-related questions over the past [X weeks/months], most recently around [specific issue, e.g., role assignment for new team members / restricted access to the Reports module]. I want to make sure we resolve this pattern once and for all.\n\nBased on your team's goal of [e.g., enabling your operations team to manage user access independently], here are the concrete steps to get there:\n\n1. [Customer Admin action] Log in to Settings > Permissions > Roles and confirm that the 'Operations Manager' role has the 'User Management' toggle enabled. Owner: Your IT admin, [Name if known]. Target: by [date, e.g., end of this week].\n2. [CSM/Support action] I will send you a tailored permissions matrix for your current seat types by [specific date, e.g., Wednesday, July 16] so your team has a single reference document. Owner: Me ([CSM Name]).\n3. [Validation step] Once step 1 is complete, have [admin name] test access with a non-admin user account and confirm in our shared Slack channel / by reply email. Owner: Your team. Target: [date].\n4. [Escalation path] If the toggle does not resolve the issue, I will escalate to our Tier 2 Support team and loop in [Support Engineer name/alias] within 24 hours.\n\nI'll follow up on [specific date] to confirm everything is working. If anything comes up before then, please reply here or ping me directly at [CSM contact].\n\nBest,\n[CSM Name]"
+    },
+    {
+      "output_id": "O008",
+      "account_id": "A015",
+      "output_type": "Roadmap response",
+      "standards_evaluated": [
+        {
+          "standard_id": "QS002",
+          "standard_name": "Actionability",
+          "verdict": "FAIL",
+          "comment": "No concrete next steps, no named owner, no timeline. 'Collect requirements and escalate to product' is vague \u2014 who collects them, by when, what happens after escalation, and when can the customer expect a response?"
+        },
+        {
+          "standard_id": "QS004",
+          "standard_name": "Tone and clarity",
+          "verdict": "NEEDS_WORK",
+          "comment": "The sentence is brief but reads as a deflection rather than a professional, confidence-inspiring response. 'Not finalized' without any context or framing is likely to increase customer anxiety rather than reassure them."
+        },
+        {
+          "standard_id": "QS005",
+          "standard_name": "Escalation judgment",
+          "verdict": "NEEDS_WORK",
+          "comment": "Escalating to product may be appropriate for a strategic roadmap concern, but the draft provides no judgment about urgency, no clarity on what the escalation path looks like, and risks appearing as a reflexive pass-off rather than a considered escalation."
+        }
+      ],
+      "overall": "REJECT",
+      "gaps": [
+        "No specific next steps defined (who does what, by when)",
+        "No named owner or DRI for the follow-up",
+        "No timeline or expected response window given to the customer",
+        "No acknowledgment of the customer's concern or its strategic importance",
+        "Escalation path is unnamed and unexplained",
+        "No interim value offered while roadmap is pending"
+      ],
+      "suggested_revision": "Thank you for raising this \u2014 understanding your integration requirements is a priority for us. Here is what we will do next: (1) I (your CSM) will schedule a 30-minute requirements-gathering call with your team this week to document your specific integration needs. (2) I will compile those requirements into a formal product request and submit it to our Product team by [date, e.g., end of next week], tagging it to your account tier for appropriate visibility. (3) Our Product team reviews strategic requests on a [bi-weekly/monthly] cycle; I will share their feedback with you by [specific date]. In the meantime, I am happy to explore whether any existing integration capabilities or workarounds could address your near-term needs. Does Thursday or Friday work for the requirements call?"
+    }
+  ]
+}

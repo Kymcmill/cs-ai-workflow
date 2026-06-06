@@ -1,0 +1,176 @@
+{
+  "checks": [
+    {
+      "check": "account_review.coverage",
+      "status": "PASS",
+      "detail": "18 assessments for 18 accounts"
+    },
+    {
+      "check": "account_review.valid_status",
+      "status": "PASS",
+      "detail": "all statuses in allowed set"
+    },
+    {
+      "check": "account_review.non_empty_summary",
+      "status": "PASS",
+      "detail": "every assessment has a summary"
+    },
+    {
+      "check": "account_review.has_signals",
+      "status": "PASS",
+      "detail": "every assessment cites signals"
+    },
+    {
+      "check": "account_review.known_accounts",
+      "status": "PASS",
+      "detail": "all account_ids known"
+    },
+    {
+      "check": "prioritization.coverage",
+      "status": "PASS",
+      "detail": "18 ranked for 18 accounts"
+    },
+    {
+      "check": "prioritization.no_duplicates",
+      "status": "PASS",
+      "detail": "no account ranked twice"
+    },
+    {
+      "check": "prioritization.contiguous_ranks",
+      "status": "PASS",
+      "detail": "ranks are 1..N in order"
+    },
+    {
+      "check": "prioritization.valid_priority",
+      "status": "PASS",
+      "detail": "all priorities valid"
+    },
+    {
+      "check": "prioritization.non_empty_reason",
+      "status": "PASS",
+      "detail": "every ranking has a reason"
+    },
+    {
+      "check": "prioritization.known_accounts",
+      "status": "PASS",
+      "detail": "all ranked account_ids known"
+    },
+    {
+      "check": "issue_handler.coverage",
+      "status": "PASS",
+      "detail": "12 handled for 12 tickets"
+    },
+    {
+      "check": "issue_handler.valid_severity",
+      "status": "PASS",
+      "detail": "all severities valid"
+    },
+    {
+      "check": "issue_handler.draft_when_needed",
+      "status": "PASS",
+      "detail": "drafts present wherever needs_response is true"
+    },
+    {
+      "check": "issue_handler.no_stray_draft",
+      "status": "PASS",
+      "detail": "no drafts where none were requested"
+    },
+    {
+      "check": "issue_handler.escalation_reason",
+      "status": "PASS",
+      "detail": "every escalation has a reason"
+    },
+    {
+      "check": "issue_handler.known_accounts",
+      "status": "PASS",
+      "detail": "all account_ids known"
+    },
+    {
+      "check": "checkin_support.coverage",
+      "status": "PASS",
+      "detail": "12 packs for 12 check-ins"
+    },
+    {
+      "check": "checkin_support.non_empty",
+      "status": "PASS",
+      "detail": "every pack has agenda + talking points"
+    },
+    {
+      "check": "checkin_support.known_accounts",
+      "status": "PASS",
+      "detail": "all account_ids known"
+    },
+    {
+      "check": "quality_review.coverage",
+      "status": "PASS",
+      "detail": "8 reviews for 8 outputs"
+    },
+    {
+      "check": "quality_review.valid_overall",
+      "status": "PASS",
+      "detail": "all overall verdicts valid"
+    },
+    {
+      "check": "quality_review.valid_standard_verdict",
+      "status": "PASS",
+      "detail": "all per-standard verdicts valid"
+    },
+    {
+      "check": "quality_review.non_empty_revision",
+      "status": "PASS",
+      "detail": "every review has a suggested revision"
+    },
+    {
+      "check": "intervention_planner.non_empty",
+      "status": "PASS",
+      "detail": "10 plans produced"
+    },
+    {
+      "check": "intervention_planner.complete_plans",
+      "status": "PASS",
+      "detail": "every plan has objective/play/steps/owner/timing"
+    },
+    {
+      "check": "intervention_planner.high_priority_only",
+      "status": "PASS",
+      "detail": "all plans target the P0/P1 band"
+    },
+    {
+      "check": "intervention_planner.known_accounts",
+      "status": "PASS",
+      "detail": "all account_ids known"
+    },
+    {
+      "check": "escalation_router.routes_all_flagged",
+      "status": "PASS",
+      "detail": "10 routings for 10 triage-flagged escalations"
+    },
+    {
+      "check": "escalation_router.valid_destination",
+      "status": "PASS",
+      "detail": "all destinations in allowed set"
+    },
+    {
+      "check": "escalation_router.valid_urgency",
+      "status": "PASS",
+      "detail": "all urgencies valid"
+    },
+    {
+      "check": "escalation_router.non_empty_reason",
+      "status": "PASS",
+      "detail": "every routing has a reason"
+    },
+    {
+      "check": "escalation_router.known_accounts",
+      "status": "PASS",
+      "detail": "all account_ids known"
+    }
+  ],
+  "summary": {
+    "total": 33,
+    "passed": 33,
+    "failed": 0,
+    "warnings": 0,
+    "ok": true
+  }
+}

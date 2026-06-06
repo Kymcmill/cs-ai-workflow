@@ -1,0 +1,269 @@
+{
+  "prep_packs": [
+    {
+      "checkin_id": "C001",
+      "account_id": "A008",
+      "account_name": "Harbor Insurance",
+      "scheduled_date": "2026-05-04",
+      "checkin_type": "Implementation recovery",
+      "topics_to_cover": "SSO status, rollout unblock plan, executive confidence",
+      "agenda": "Harbor Insurance \u2013 Implementation Recovery Check-In | May 4, 2026\n\n1. Opening & alignment on recovery priorities (5 min)\n2. SSO status update & technical escalation recap (15 min)\n3. Rollout unblock plan \u2013 milestones, owners, timeline (15 min)\n4. Executive confidence & stakeholder alignment (10 min)\n5. Agreed next steps & success criteria (5 min)",
+      "talking_points": [
+        "SSO Escalation Update: On April 17, Morgan committed to coordinating a technical escalation on the SSO blockers. Come prepared with a specific status: Is the blocker resolved, in progress, or still open? Share the engineering/support ticket reference and the current ETA to resolution. Do not leave this vague \u2014 Harbor's entire rollout is gated on this.",
+        "Rollout Unblock Plan: Once SSO is confirmed on track, walk through a concrete re-sequenced rollout plan with named milestones, dates, and owners on both sides. Acknowledge the delay directly and position this as a joint recovery plan. Confirm whether the original go-live target needs to be formally revised and reset expectations accordingly.",
+        "Executive Confidence \u2013 Renewal Context: With a health score of 48, declining usage, and renewal on June 12, 2026 (39 days away), executive confidence is critical. Acknowledge the implementation friction candidly and articulate what is being done differently going forward. Reinforce the value Harbor will realize post-launch and tie the recovery plan to their stated goal of completing the rollout. Avoid overselling \u2014 credibility is the priority here.",
+        "Usage & Adoption Trend: Usage has been declining \u2014 flag this as a direct consequence of the SSO/rollout delay and confirm that the recovery plan will reverse it. Set a measurable adoption baseline to hit within 30 days of go-live to demonstrate momentum before renewal.",
+        "Renewal Readiness: Given the June 12 renewal date, surface the renewal conversation carefully \u2014 do not lead with it, but ensure the VP Ops and Admin Lead understand that a successful recovery and launch is the foundation for a strong renewal. Identify whether an executive sponsor or economic buyer needs to be looped in before renewal discussions begin."
+      ],
+      "open_follow_ups": [
+        "[From April 17 call] Morgan to coordinate technical escalation on SSO blockers \u2014 STATUS UPDATE REQUIRED before or at this call. Confirm resolution path and timeline with Harbor's Admin Lead.",
+        "[From April 17 call] Rollout unblock plan to be developed following SSO resolution \u2014 present a draft plan at this check-in with milestones and owners clearly defined.",
+        "[Carry forward] Confirm whether VP Ops has visibility into escalation progress or if a separate executive update was provided between April 17 and May 4.",
+        "[New \u2013 pre-call action] Identify if an executive sponsor above VP Ops level needs to be engaged given health score (48) and proximity to renewal (June 12, 2026)."
+      ]
+    },
+    {
+      "checkin_id": "C002",
+      "account_id": "A005",
+      "account_name": "Evergreen Finance",
+      "scheduled_date": "2026-05-05",
+      "checkin_type": "Renewal value review",
+      "topics_to_cover": "ROI summary, adoption proof, renewal risk",
+      "agenda": "Evergreen Finance \u2013 Renewal Value Review | May 5, 2026 | CSM: Morgan Lee\n\n1. Welcome & meeting objectives (5 min)\n2. ROI summary & measurable value delivered (15 min)\n3. Adoption proof points & usage highlights (10 min)\n4. Renewal risk discussion & path forward (10 min)\n5. Open follow-ups & next steps (5 min)",
+      "talking_points": [
+        "ROI SUMMARY: Present the renewal value snapshot requested by the exec sponsor on 4/23. Lead with hard numbers \u2014 cost savings, time saved, or revenue influenced attributable to the platform. Anticipate the ask for a concise, exec-friendly format; have a 1-page or slide-ready summary ready to share on screen.",
+        "ADOPTION PROOF: Directly address the declining product usage trend (current health score: 67). Identify which teams or workflows have strong adoption vs. those that have dropped off. Frame this as an opportunity \u2014 highlight success stories from active users and propose a targeted re-engagement plan for underutilized areas.",
+        "RENEWAL RISK: Acknowledge the usage decline and low health score proactively. Position the conversation around what success looks like for Evergreen Finance in the next contract year. Identify whether the blocker is technical, organizational, or value-perception \u2014 and come with a mitigation proposal ready (e.g., enablement, executive alignment, expanded support).",
+        "EXPANSION SIGNAL: Medium expansion signal exists \u2014 if the ROI conversation lands well and risk is addressed, introduce a natural segue to incremental value opportunities (additional seats, new modules, or deeper RevOps use case coverage). Don't lead with this; use it as a positive close if sentiment is strong.",
+        "RENEWAL TIMELINE: With renewal date of May 28, 2026 \u2014 only 23 days out \u2014 emphasize urgency without pressure. Frame today's call as the decision-enabling conversation and align on what the exec sponsor needs to move forward confidently."
+      ],
+      "open_follow_ups": [
+        "[From 4/23 call] Renewal value snapshot \u2014 confirm this has been prepared and is ready to present to exec sponsor and RevOps lead today. This was the primary ask from the last call and must be delivered in this meeting.",
+        "[From 4/23 call] Exec sponsor requested a concise ROI summary \u2014 validate that the format meets their expectations during the call and offer to send a leave-behind version post-meeting.",
+        "[Carried forward \u2013 to close in this call] Agree on renewal decision timeline and identify any remaining internal approvals or procurement steps needed on Evergreen Finance's side before May 28 renewal date."
+      ]
+    },
+    {
+      "checkin_id": "C003",
+      "account_id": "A014",
+      "account_name": "Northstar Travel",
+      "scheduled_date": "2026-05-05",
+      "checkin_type": "Mobile adoption plan",
+      "topics_to_cover": "Mobile onboarding issue, renewal timeline",
+      "agenda": "Northstar Travel Check-In | May 5, 2026 | Mobile Adoption Plan & Renewal Alignment\n\n1. Open & reconnect (5 min)\n2. Mobile onboarding issue: status update & resolution plan (20 min)\n3. Field-team adoption progress & next steps (10 min)\n4. Renewal timeline discussion (10 min)\n5. Confirm action items & next check-in (5 min)",
+      "talking_points": [
+        "MOBILE ONBOARDING FRICTION \u2014 Follow up on the onboarding plan sent after the Apr 16 call. Walk through the specific friction points blocking field-team onboarding. Confirm whether the plan was received and actioned, and identify any remaining blockers. Come prepared with a step-by-step remediation path and offer hands-on enablement if needed.",
+        "FIELD-TEAM ADOPTION GOAL \u2014 Northstar's stated goal is to increase field-team onboarding via mobile. With health score at 52 and usage trending down, connect adoption progress directly to business outcomes (e.g., faster field reporting, reduced admin burden). Set a concrete adoption milestone target for the next 30 days.",
+        "PRODUCT USAGE DECLINE \u2014 Usage has been declining. Acknowledge this directly and ask what's getting in the way. Is it purely the mobile onboarding issue, or are there other gaps? Tie resolution of the mobile friction to reversing the usage trend \u2014 frame it as a shared priority.",
+        "RENEWAL TIMELINE (May 20, 2026) \u2014 Renewal is 15 days out. Given the health score and declining usage, proactively address any risk to renewal. Confirm Northstar's intent, identify any internal approvals or procurement steps needed, and align on a decision timeline. Do not leave this call without a clear next step on renewal.",
+        "EXPANSION SIGNAL IS LOW \u2014 No upsell push at this stage. Focus entirely on stabilizing adoption and securing renewal. Expansion conversation can be revisited once usage trend reverses and health score improves."
+      ],
+      "open_follow_ups": [
+        "[From Apr 16 call] Send mobile onboarding plan to Admin and Regional Manager \u2014 confirm receipt and review status on this call.",
+        "[Carried forward] Identify and document specific mobile onboarding friction points experienced by field team \u2014 resolve or escalate before renewal date.",
+        "[New \u2014 to assign on May 5 call] Agree on a 30-day mobile adoption milestone with measurable target (e.g., X field users completing onboarding flow).",
+        "[New \u2014 to assign on May 5 call] Confirm renewal decision timeline and next internal step on Northstar's side (approver, procurement, legal if applicable) \u2014 target signature before May 20.",
+        "[New \u2014 to assign on May 5 call] Schedule a follow-up check-in within 2 weeks to confirm adoption progress and close renewal loop."
+      ]
+    },
+    {
+      "checkin_id": "C004",
+      "account_id": "A003",
+      "account_name": "Cobalt Health",
+      "scheduled_date": "2026-05-06",
+      "checkin_type": "Analytics expansion planning",
+      "topics_to_cover": "New department rollout, best-practice setup",
+      "agenda": "Cobalt Health \u2013 Analytics Expansion Planning Check-In | May 6, 2026 | CSM: Morgan Lee\n\n1. Quick wins & usage recap (5 min)\n2. Analytics team rollout: scope, timeline & stakeholders (15 min)\n3. Best-practice configuration walkthrough (15 min)\n4. Rollout plan review & next steps (10 min)\n5. Open Q&A and follow-up alignment (5 min)",
+      "talking_points": [
+        "**Usage momentum:** Cobalt Health's product usage is on a growing trend and health score sits at 88 \u2014 open by reinforcing this positive trajectory and connecting it directly to the value the analytics team expansion will unlock.",
+        "**Rollout scope confirmation:** Revisit the goal surfaced on 4/25 \u2014 rolling the platform out to the analytics team. Confirm: How many users are in scope? Which analytics workflows are highest priority? Are there any new stakeholders (e.g., data engineers, department heads) who should be looped in?",
+        "**Best-practice configuration:** Come prepared to walk through recommended setup for analytics team onboarding \u2014 including permission structures, dashboard templates, data source connections, and any governance guardrails relevant to a healthcare enterprise context. Address the blocker flagged on 4/25 directly.",
+        "**Rollout plan delivery:** Present the rollout plan that was committed as a follow-up from the 4/25 call. Walk through phasing, milestones, owner assignments, and success criteria so the analytics director can socialize it internally.",
+        "**Expansion opportunity:** Given high expansion signals and a renewal date of December 1, 2026, this rollout is a natural lead-in to a broader expansion conversation. Plant seeds around additional department use cases or seat growth without forcing \u2014 let the roadmap speak.",
+        "**Success metrics alignment:** Define what a successful analytics team rollout looks like for Cobalt Health \u2014 agree on 30/60/90-day checkpoints and KPIs to track adoption and value realization."
+      ],
+      "open_follow_ups": [
+        "[From 4/25 call] Share rollout plan with analytics director \u2014 confirm this is delivered and reviewed during today's call.",
+        "[From 4/25 call] Provide best-practice configuration guidance for analytics team setup \u2014 address live in today's session with documentation to follow.",
+        "[New \u2013 to assign today] Identify internal Cobalt Health rollout owner/champion on the analytics team who will coordinate user onboarding.",
+        "[New \u2013 to assign today] Agree on go-live target date for analytics team and schedule a follow-up touchpoint to track adoption progress."
+      ]
+    },
+    {
+      "checkin_id": "C005",
+      "account_id": "A006",
+      "account_name": "Futura Robotics",
+      "scheduled_date": "2026-05-06",
+      "checkin_type": "Premium automation exploration",
+      "topics_to_cover": "Automation limits, premium use cases",
+      "agenda": "Futura Robotics \u2013 Premium Automation Exploration Check-In | May 6, 2026 | CSM: Riley Patel\n\n1. Welcome & recap of April 22 discussion (5 min)\n2. Review current automation usage and limits (10 min)\n3. Walk through premium automation use cases tailored to Futura Robotics (15 min)\n4. Address budget approval status and path forward (10 min)\n5. Align on next steps and timeline (5 min)",
+      "talking_points": [
+        "RECAP & CONTINUITY: Since the April 22 call, we committed to sharing premium automation options. Today's session delivers on that \u2013 we're here to go deeper on the specific use cases most relevant to Futura Robotics' product operations workflows.",
+        "CURRENT USAGE & LIMITS: Walk through where Futura Robotics stands today against their current automation limits. Highlight which limits they are approaching or have hit, using usage trend data (product usage is growing) to show the trajectory and why expanding now makes sense.",
+        "PREMIUM USE CASES: Present 2\u20133 targeted premium automation scenarios directly tied to the product operations lead's goals (e.g., higher-volume workflow automation, advanced triggers, cross-system orchestration). Frame each use case around time savings, error reduction, or throughput gains specific to a robotics product ops context.",
+        "EXPANSION VALUE & ROI: Reinforce that Futura Robotics is already showing strong engagement (health score 82, growing usage). Premium automation is a natural next step \u2013 position the investment as an accelerant to goals they've already articulated, not a new ask.",
+        "BUDGET BLOCKER: Acknowledge that budget approval was flagged as the key blocker on April 22. Ask directly: what is the status of that approval, who are the internal stakeholders involved, and is there anything we can provide (business case, ROI estimates, vendor documentation) to help move it forward?",
+        "RENEWAL CONTEXT (internal talking point \u2013 not to lead with): Renewal is September 30, 2026. An expansion conversation now gives runway to structure a combined renewal + upgrade deal. Keep this in mind when discussing timeline and pricing flexibility.",
+        "NEXT STEPS: Leave the call with a clear owner and date for the budget decision, and agreement on whether a follow-up demo or stakeholder call is needed."
+      ],
+      "open_follow_ups": [
+        "[From April 22] Send premium automation options to the product operations lead \u2013 confirm this was received and walk through the details live on this call if not yet reviewed."
+      ]
+    },
+    {
+      "checkin_id": "C006",
+      "account_id": "A010",
+      "account_name": "Juniper Manufacturing",
+      "scheduled_date": "2026-05-07",
+      "checkin_type": "Usage dashboard recovery",
+      "topics_to_cover": "Reporting usage drop, export data trust",
+      "agenda": "Juniper Manufacturing \u2013 Usage Dashboard Recovery Check-In | May 7, 2026 | CSM: Taylor Chen\n1. Open & recap (5 min): Revisit context from April 24 call and confirm today's goals\n2. Data freshness investigation update (15 min): Share findings on the report export trust issue; walk through any fixes or workarounds implemented\n3. Reporting usage deep-dive (15 min): Review current dashboard usage trends together; identify specific drop-off points and root causes\n4. Path to recovery (10 min): Align on concrete next steps to rebuild confidence in exports and reverse the usage decline\n5. Wrap-up & open items (5 min): Confirm owners, dates, and any escalations needed",
+      "talking_points": [
+        "Usage drop context: On April 24, the department admin flagged a noticeable decline in reporting usage. Acknowledge this is a top priority and that we've been actively investigating since that call \u2014 show we took it seriously.",
+        "Data freshness & export trust: Come prepared with specific findings \u2014 is there a lag in data pipeline refresh? A known discrepancy in exported vs. dashboard figures? Walk the customer through exactly what was found and what has been (or will be) done to resolve it. If not fully resolved, give a clear ETA and interim workaround.",
+        "Quantify the usage decline: Reference the product usage trend data \u2014 usage is declining and health score sits at 58. Be transparent that we see this in our data too, and frame the conversation around fixing it together, not just reporting the problem back to them.",
+        "Rebuild trust in exports: Reporting exports are a core workflow for manufacturing operations. Tie the resolution back to their goal \u2014 reliable, trustworthy data they can act on. If QA steps or audit trails can be shown, demonstrate them.",
+        "Renewal context (internal awareness, not to be led with): Renewal is July 2, 2026 \u2014 less than 2 months out. Resolving this usage and trust issue is critical to a healthy renewal conversation. If the call goes well, optionally explore whether there are adjacent teams or use cases that could benefit (medium expansion signal).",
+        "Risk flag: If the data freshness issue is not yet resolved, escalate internally before this call. Walking in without an answer will further erode trust."
+      ],
+      "open_follow_ups": [
+        "[From April 24 call] Investigate data freshness issue tied to report exports \u2014 confirm status and share findings with department admin on May 7 call."
+      ]
+    },
+    {
+      "checkin_id": "C007",
+      "account_id": "A017",
+      "account_name": "Quartz Media",
+      "scheduled_date": "2026-05-07",
+      "checkin_type": "Account reset",
+      "topics_to_cover": "Champion gap, platform value, reactivation",
+      "agenda": "Account Reset Check-In \u2014 Quartz Media | May 7, 2026\n1. Open & relationship reset (5 min)\n2. Champion gap: identify sponsor / owner going forward (10 min)\n3. Platform value review: tie product back to Quartz Media's core use case (15 min)\n4. Reactivation plan: agree on concrete next steps and success milestones (10 min)\n5. Wrap-up: confirm owners, timeline, and follow-ups (5 min)",
+      "talking_points": [
+        "CHAMPION GAP \u2014 Lead with empathy, not pressure: 'Since our last call you mentioned there wasn't a clear internal owner. Have you had a chance to identify someone who can champion the platform day-to-day? We want to make sure you have the right support structure in place.' Goal: leave the call with a named sponsor and their role confirmed.",
+        "PLATFORM VALUE \u2014 Anchor to their stated goal of rebuilding the use case: 'When we spoke in April you wanted to reestablish a clear use case. Let's walk through how teams in your space are using [product] for [relevant workflow]. I'd like to map that directly to what Quartz Media is trying to accomplish so we're not starting from scratch.' Bring 1\u20132 concrete examples or a mini success story relevant to SMB media operations.",
+        "USAGE DECLINE \u2014 Address the trend directly but constructively: 'Usage has been trending down over the past period. Before we talk about next steps, I want to understand what's been getting in the way \u2014 is it bandwidth, unclear value, a workflow mismatch, or something else?' Listen first, then position reactivation steps accordingly.",
+        "REACTIVATION PLAN \u2014 Come prepared with a lightweight 30-day plan: propose 2\u20133 specific, low-lift actions (e.g., a focused onboarding session with the new champion, a single priority workflow to activate, a check-in milestone). Make it easy to say yes. 'I've sketched out a short reset plan \u2014 I just need the right person at your end to run it with.'",
+        "RENEWAL CONTEXT (internal awareness, use carefully) \u2014 Renewal is July 22, 2026, roughly 11 weeks out. Health score is 46 and expansion signal is low. The goal of this call is stabilization and re-engagement, not upsell. Do not raise renewal unless the customer brings it up; focus entirely on restoring value and trust first."
+      ],
+      "open_follow_ups": [
+        "[From 2026-04-09] Identify a new internal sponsor / champion at Quartz Media to own the platform going forward \u2014 confirm status at the top of the call.",
+        "[From 2026-04-09] Propose and align on a formal account reset plan \u2014 this check-in is the delivery moment for that proposal; come with a draft in hand.",
+        "[Ongoing] Rebuild and document the primary use case that justifies continued investment \u2014 use today's session to draft or validate this with the operations manager."
+      ]
+    },
+    {
+      "checkin_id": "C008",
+      "account_id": "A015",
+      "account_name": "Orchid Telecom",
+      "scheduled_date": "2026-05-08",
+      "checkin_type": "Integration roadmap review",
+      "topics_to_cover": "Roadmap dependency, strategic relationship",
+      "agenda": "Orchid Telecom \u2013 Integration Roadmap Review | May 8, 2026 | CSM: Riley Patel\n1. Welcome & objectives (5 min)\n2. Roadmap dependency update \u2013 escalation outcome from product team (15 min)\n3. Integration timeline alignment for next rollout (15 min)\n4. Strategic relationship & expansion opportunities (10 min)\n5. Open follow-ups & next steps (5 min)",
+      "talking_points": [
+        "ROADMAP DEPENDENCY UPDATE: Share the outcome of the escalation to the product team (actioned after Apr 25 call). Be specific: what was confirmed, what is still TBD, and what the timeline looks like. If there are gaps, come prepared with a mitigation path or interim workaround to protect Orchid's next rollout schedule.",
+        "INTEGRATION TIMELINE ALIGNMENT: Orchid's platform director flagged that their next rollout is contingent on roadmap clarity. Walk through the confirmed integration milestones and map them against Orchid's internal rollout plan. Identify any sequencing risks early and agree on a joint checkpoint cadence.",
+        "USAGE & HEALTH: Current health score is 79 with a flat usage trend \u2013 flag this proactively. Ask what is blocking deeper adoption and whether the pending integrations are the primary constraint. This is a key lever to move the health score before renewal (Nov 1, 2026).",
+        "EXPANSION SIGNAL: Orchid shows a high expansion signal. With the integration roadmap becoming clearer, this is a natural moment to explore what additional capabilities or use cases they are planning for. Understand their 12-month platform vision and position relevant product areas accordingly \u2013 but keep the tone consultative, not sales-heavy.",
+        "STRATEGIC RELATIONSHIP: Reinforce commitment to Orchid as a strategic enterprise partner. Offer a direct line to product for ongoing roadmap input, and discuss whether a more structured executive alignment (e.g., QBR or product advisory involvement) would be valuable ahead of the Nov renewal."
+      ],
+      "open_follow_ups": [
+        "[From Apr 25 call] Escalate roadmap dependency question to product team \u2013 confirm status and share outcome with Orchid's platform director during this call.",
+        "[From Apr 25 call] Confirm integrations roadmap timeline to unblock Orchid's next rollout \u2013 bring a written summary or visual timeline if available.",
+        "[New \u2013 to action post call] Document any new roadmap commitments or caveats discussed and share a written recap with Orchid within 24 hours.",
+        "[New \u2013 to monitor] Assess whether flat usage trend is directly tied to unresolved integration dependency \u2013 log finding and create an adoption plan if confirmed."
+      ]
+    },
+    {
+      "checkin_id": "C009",
+      "account_id": "A012",
+      "account_name": "Lumen Energy",
+      "scheduled_date": "2026-05-08",
+      "checkin_type": "Permissions enablement",
+      "topics_to_cover": "Admin training, permissions confusion",
+      "agenda": "Lumen Energy \u2013 Permissions Enablement Check-In | May 8, 2026\n1. Open & recap of April 23 call (5 min)\n2. Permissions guide review & Q&A (15 min)\n3. Admin training walkthrough (15 min)\n4. Identify remaining blockers & next steps (10 min)\n5. Wrap-up & schedule follow-on if needed (5 min)",
+      "talking_points": [
+        "Recap April 23 session: acknowledge that the permission model caused confusion for the support manager and confirm whether the issues raised are still present or have evolved.",
+        "Deliver and walk through the permissions guide that was committed as a follow-up on April 23 \u2014 do not assume they have read it; walk key sections live.",
+        "Clarify the permission model end-to-end: cover role hierarchy, how permissions are inherited vs. explicitly assigned, and common misconfiguration pitfalls relevant to Lumen Energy's admin structure.",
+        "Run a structured admin training segment: identify who the day-to-day admins are, confirm they understand how to assign, revoke, and audit permissions, and surface any gaps in real time.",
+        "Tie permissions clarity to Lumen Energy's stated goal of reducing admin confusion \u2014 frame this session as a direct investment in their operational efficiency and support team productivity.",
+        "Flag health score context internally (63 \u2014 at-risk range): use this session to rebuild confidence and demonstrate hands-on partnership. Look for any signs of broader dissatisfaction beyond the permissions topic.",
+        "Probe for expansion readiness: with a medium expansion signal and $190K ACV, ask whether additional teams or use cases are being considered that might require new permission structures or user roles \u2014 this opens a natural land-and-expand conversation.",
+        "Renewal is August 5, 2026 \u2014 approximately 3 months out. Ensure this session leaves Lumen Energy feeling supported and progressing, not stuck. Do not raise renewal explicitly unless the customer opens the door."
+      ],
+      "open_follow_ups": [
+        "[From April 23] Provide permissions guide to support manager \u2014 confirm delivery and review during this call.",
+        "Confirm whether permission model confusion has caused any downstream support tickets or workflow disruptions since April 23.",
+        "Identify all current admins at Lumen Energy and validate they have been or will be included in training outreach.",
+        "Document any new permission-related questions or gaps surfaced during this session and send a written summary within 24 hours post-call."
+      ]
+    },
+    {
+      "checkin_id": "C010",
+      "account_id": "A018",
+      "account_name": "Redwood Cloud",
+      "scheduled_date": "2026-05-11",
+      "checkin_type": "Expansion rollout design",
+      "topics_to_cover": "Governance plan, multi-team adoption",
+      "agenda": "Redwood Cloud \u2013 Expansion Rollout Design Check-In | May 11, 2026 | Owner: Riley Patel. Agenda: (1) Recap of expansion goals and progress since April 26 call (~5 min), (2) Present and align on governance plan for multi-team rollout (~20 min), (3) Walk through phased rollout approach and milestone ownership (~15 min), (4) Identify blockers, stakeholder gaps, and next steps (~10 min).",
+      "talking_points": [
+        "GOAL ALIGNMENT \u2013 Redwood Cloud's stated objective is a successful multi-team rollout. Open by confirming this is still the top priority for the platform team and ask whether scope or timelines have shifted since April 26.",
+        "GOVERNANCE PLAN \u2013 This was the key blocker from the last call. Come prepared with a draft governance framework: who owns decisions at the team level vs. platform level, how access and permissions will be structured across teams, and what the escalation path looks like. Ask the customer to validate or red-line the draft.",
+        "PHASED ROLLOUT APPROACH \u2013 Present the draft phased rollout (action item carried from April 26). Recommend a crawl-walk-run structure: Phase 1 \u2013 pilot with 1-2 teams, Phase 2 \u2013 expand to 3-5 teams with governance guardrails in place, Phase 3 \u2013 full org rollout. Anchor each phase to measurable success criteria.",
+        "MULTI-TEAM ADOPTION RISKS \u2013 Proactively surface common adoption risks: inconsistent use across teams, lack of team-level champions, training gaps, and shadow IT workarounds. Ask the customer which of these feel most real to them and co-develop mitigations.",
+        "EXPANSION SIGNAL AND VALUE \u2013 With a high expansion signal and growing usage, reinforce the ROI story. Connect the rollout to the business outcomes Redwood Cloud cares about. This positions the expansion as mission-critical ahead of the October 2026 renewal.",
+        "STAKEHOLDER MAP \u2013 Ask whether the right stakeholders are in the room for rollout decisions. If team leads or a governance committee have not yet been engaged, flag this as a risk and offer to support a broader stakeholder alignment session.",
+        "NEXT STEPS AND OWNERSHIP \u2013 Close with a crisp action plan: who owns what, by when, and what Riley needs to do to unblock the customer before the next check-in."
+      ],
+      "open_follow_ups": [
+        "[From April 26 call] Draft phased rollout approach \u2013 confirm draft is ready to present and has been reviewed internally before the May 11 call.",
+        "[From April 26 call] Governance plan \u2013 this was flagged as a blocker; confirm a governance framework draft is prepared to share with Redwood Cloud's platform team for review and sign-off.",
+        "[Ongoing] Identify team-level champions or leads across the target teams who will own adoption within their respective groups \u2013 not yet confirmed as of last call."
+      ]
+    },
+    {
+      "checkin_id": "C011",
+      "account_id": "A001",
+      "account_name": "Acme Retail",
+      "scheduled_date": "2026-05-11",
+      "checkin_type": "Reporting recovery",
+      "topics_to_cover": "Dashboard export issue, adoption decline",
+      "agenda": "Acme Retail \u2013 Reporting Recovery Check-In | May 11, 2026 | CSM: Taylor Chen\n1. Open & recap (5 min): Revisit April 21 conversation and confirm today's objectives\n2. Dashboard export issue update (15 min): Share investigation findings, confirm resolution or next steps\n3. Adoption decline deep-dive (15 min): Review usage trends, identify barriers, and agree on a recovery plan\n4. Success milestones & near-term actions (5 min): Align on measurable targets before next check-in\n5. Wrap-up & open items (5 min): Confirm owners, dates, and any escalations needed",
+      "talking_points": [
+        "**Dashboard Export Issue \u2013 Investigation Findings:** Come prepared with a clear status update from the engineering/support team. Walk the Operations lead through exactly what was found, what was fixed (or what the fix timeline is), and how they can confirm exports are working on their end. Do not leave this call without a confirmed resolution path \u2014 this is the primary blocker to restoring reporting adoption.",
+        "**Adoption Decline \u2013 Make It Concrete:** Usage trend is declining and health score sits at 72. Before the call, pull specific usage data (e.g., DAU/WAU drop, feature drop-off points) so you can show Acme Retail exactly where engagement fell off. Frame this around their stated goal \u2014 restoring reporting adoption \u2014 and ask the Operations lead to confirm whether the export bug was the sole driver or if there are additional workflow gaps.",
+        "**Recovery Plan \u2013 Get Commitments:** Propose a lightweight adoption recovery plan: e.g., a re-engagement session for the reporting team once exports are stable, a 30-day usage milestone to track against, and a named internal champion at Acme who will drive usage. Tie this to the July 2026 renewal \u2014 a healthy usage trend heading into renewal protects the contract and opens the door to expansion conversations later.",
+        "**Renewal Positioning (Internal Awareness):** Renewal is 14 months out (July 15, 2026) but with a declining usage trend and low expansion signal, now is the time to start building value. Do not raise renewal directly today, but ensure every action agreed on ties back to demonstrable ROI for Acme Retail's operations team.",
+        "**Risk Acknowledgment:** Acknowledge the friction the export issue caused without over-apologizing. Show that the problem was taken seriously, investigated promptly, and that Acme has a dedicated partner in Taylor Chen to keep things on track."
+      ],
+      "open_follow_ups": [
+        "[From April 21 call] Investigate and resolve the reporting data / dashboard export issue \u2014 provide a full status update and confirm whether this is now closed or still in progress with an ETA.",
+        "[From April 21 call] Define and share a concrete plan to restore reporting adoption following the export disruption \u2014 bring a proposed plan to this call for the Operations lead to react to."
+      ]
+    },
+    {
+      "checkin_id": "C012",
+      "account_id": "A002",
+      "account_name": "BrightPath Logistics",
+      "scheduled_date": "2026-05-12",
+      "checkin_type": "Integration stabilization",
+      "topics_to_cover": "Sync failures, technical escalation",
+      "agenda": "BrightPath Logistics \u2013 Integration Stabilization Check-In | May 12, 2026 | CSM: Taylor Chen\n\n1. Open & recap (5 min) \u2013 Acknowledge prior escalation and set expectations for today\n2. Sync failure status update (15 min) \u2013 Review integration log findings and current failure rate\n3. Technical escalation debrief (10 min) \u2013 Confirm escalation path, owners, and resolution timeline\n4. Impact on BrightPath operations (10 min) \u2013 Understand downstream business impact of instability\n5. Next steps & commitments (5 min) \u2013 Agree on action items and follow-up cadence",
+      "talking_points": [
+        "SYNC FAILURE STATUS: Open with a direct acknowledgment \u2014 'We know repeated sync failures have been disruptive. Here's where we stand on the investigation.' Share specific findings from the integration logs that were escalated after the April 18 call. Quantify improvement or remaining gaps (e.g., failure rate before vs. now).",
+        "TECHNICAL ESCALATION UPDATE: Confirm that the escalation initiated on April 18 has been formally logged and assigned. Introduce the technical owner by name if engineering is involved. Share a committed resolution timeline \u2014 avoid vague language. BrightPath's IT manager needs to bring concrete answers back to their team.",
+        "BUSINESS IMPACT CHECK-IN: Ask the IT manager directly: 'How are the sync failures affecting day-to-day logistics operations?' This surfaces urgency, builds empathy, and helps us prioritize. Health score is at 61 \u2014 this conversation is critical to preventing further decline ahead of the June 2026 renewal.",
+        "STABILIZATION PLAN: Walk through the specific steps being taken to stabilize the integration \u2014 monitoring alerts, log review cadence, any configuration changes. Set a clear definition of 'stable' so BrightPath knows what success looks like and when they can expect it.",
+        "RENEWAL FRAMING (soft): With renewal at June 30, 2026, stability must be restored in the next 4\u20136 weeks. Do not lead with commercial pressure, but ensure the customer feels confident we are invested in their success long-term. Expansion signal is medium \u2014 stability is the prerequisite for any growth conversation.",
+        "HEALTH SCORE AWARENESS (internal): Current score of 61 and flat usage trend signals disengagement risk. Listen for signs of frustration or shadow IT workarounds. If sentiment is negative, flag for internal escalation post-call."
+      ],
+      "open_follow_ups": [
+        "[FROM APRIL 18 CALL] Escalate integration logs to engineering \u2014 confirm this was completed and share findings with IT manager on this call.",
+        "[FROM APRIL 18 CALL] Stabilize data sync \u2014 provide a status update: is sync currently stable, partially stable, or still failing? Define current failure frequency.",
+        "[CARRY FORWARD] Assign a named technical owner to the BrightPath integration issue and confirm direct communication channel with IT manager.",
+        "[CARRY FORWARD] Establish a monitoring check-in cadence (suggested: weekly until stable) \u2014 confirm BrightPath's preferred contact and communication method.",
+        "[NEW \u2013 TO OPEN ON THIS CALL] Agree on a joint definition of 'integration stable' and document the criteria for closing out this escalation."
+      ]
+    }
+  ]
+}

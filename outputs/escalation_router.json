@@ -1,0 +1,103 @@
+{
+  "routings": [
+    {
+      "source": "support_ticket",
+      "source_id": "T001",
+      "account_id": "A008",
+      "account_name": "Harbor Insurance",
+      "destination": "Support Engineering",
+      "urgency": "URGENT",
+      "reason": "Critical recurring SSO authentication failure blocking implementation with executive escalation and urgent engineering investigation required."
+    },
+    {
+      "source": "support_ticket",
+      "source_id": "T002",
+      "account_id": "A002",
+      "account_name": "BrightPath Logistics",
+      "destination": "Support Engineering",
+      "urgency": "HIGH",
+      "reason": "Recurring integration sync failures blocking enterprise account with declining health and low NPS; requires immediate technical root-cause analysis and remediation plan."
+    },
+    {
+      "source": "support_ticket",
+      "source_id": "T003",
+      "account_id": "A014",
+      "account_name": "Northstar Travel",
+      "destination": "Renewals / Account Exec",
+      "urgency": "URGENT",
+      "reason": "Critical churn risk 26 days pre-renewal with 19-point health drop, 12% user attrition, NPS of 3, and unresolved blocking issue requiring immediate commercial intervention and account recovery strategy."
+    },
+    {
+      "source": "support_ticket",
+      "source_id": "T004",
+      "account_id": "A010",
+      "account_name": "Juniper Manufacturing",
+      "destination": "CSM Manager",
+      "urgency": "HIGH",
+      "reason": "At-risk mid-market account (health score 58) with 29% decline in key feature users and 6 months pre-renewal requires immediate CSM leadership intervention to diagnose churn risk and prevent renewal loss."
+    },
+    {
+      "source": "support_ticket",
+      "source_id": "T006",
+      "account_id": "A017",
+      "account_name": "Quartz Media",
+      "destination": "CSM Manager",
+      "urgency": "HIGH",
+      "reason": "Stalled usage (health score 46), declining active users, and renewal in 3 months indicate relationship/coverage issue requiring CSM oversight and accountability rather than escalation away from assigned CSM."
+    },
+    {
+      "source": "support_ticket",
+      "source_id": "T007",
+      "account_id": "A005",
+      "account_name": "Evergreen Finance",
+      "destination": "Renewals / Account Exec",
+      "urgency": "URGENT",
+      "reason": "Renewal in 35 days with declining health (76\u219267), 14.7% user drop, critical NPS of 5, and executive sponsor requesting usage review signals acute churn/renewal risk requiring immediate commercial intervention."
+    },
+    {
+      "source": "support_ticket",
+      "source_id": "T008",
+      "account_id": "A004",
+      "account_name": "DeltaEd Services",
+      "destination": "CSM Manager",
+      "urgency": "URGENT",
+      "reason": "Champion departure with 40% user decline and health score collapse (73\u219254) requires CSM oversight to prevent churn and rebuild stakeholder engagement before August 2026 renewal."
+    },
+    {
+      "source": "support_ticket",
+      "source_id": "T009",
+      "account_id": "A015",
+      "account_name": "Orchid Telecom",
+      "destination": "Product",
+      "urgency": "HIGH",
+      "reason": "Enterprise account with strategic integration roadmap dependency affecting renewal risk; requires Product alignment on timeline and capability clarity before renewal window."
+    },
+    {
+      "source": "support_ticket",
+      "source_id": "T010",
+      "account_id": "A001",
+      "account_name": "Acme Retail",
+      "destination": "Renewals / Account Exec",
+      "urgency": "URGENT",
+      "reason": "Renewal at risk in 3 months due to collapsing adoption metrics (24% active user decline, 37.5% feature user drop) combined with blocking data integrity issue; requires commercial intervention and resources beyond CSM scope."
+    },
+    {
+      "source": "support_ticket",
+      "source_id": "T011",
+      "account_id": "A006",
+      "account_name": "Futura Robotics",
+      "destination": "Renewals / Account Exec",
+      "urgency": "MEDIUM",
+      "reason": "Expansion opportunity signal from healthy mid-market account approaching premium tier upgrade before September 2026 renewal window; requires commercial engagement to capture upsell potential."
+    },
+    {
+      "source": "support_ticket",
+      "source_id": "T012",
+      "account_id": "A003",
+      "account_name": "Cobalt Health",
+      "destination": "Renewals / Account Exec",
+      "urgency": "MEDIUM",
+      "reason": "Enterprise account expansion opportunity with high health signal; coordinate with CSM and Account Exec for department onboarding and upsell strategy to maximize ARR growth."
+    }
+  ]
+}

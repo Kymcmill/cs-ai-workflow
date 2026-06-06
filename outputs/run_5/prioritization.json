@@ -1,0 +1,166 @@
+{
+  "ranked": [
+    {
+      "rank": 1,
+      "account_id": "A008",
+      "account_name": "Harbor Insurance",
+      "priority": "P0",
+      "contract_value": "240000",
+      "renewal_date": "2026-06-12",
+      "reason": "CRITICAL health, $240K contract, renewal in 6 days with NPS 2 and 22% user decline\u2014immediate intervention required to prevent churn."
+    },
+    {
+      "rank": 2,
+      "account_id": "A002",
+      "account_name": "BrightPath Logistics",
+      "priority": "P0",
+      "contract_value": "128000",
+      "renewal_date": "2026-06-30",
+      "reason": "$128K contract renews in 24 days, WATCH status with 8-point health drop, NPS 4, unresolved integration issues, and no CSM contact since April\u2014urgent remediation needed."
+    },
+    {
+      "rank": 3,
+      "account_id": "A005",
+      "account_name": "Evergreen Finance",
+      "priority": "P0",
+      "contract_value": "175000",
+      "renewal_date": "2026-05-28",
+      "reason": "$175K contract, renewal overdue (2026-05-28), AT_RISK status with declining users and NPS 5\u2014exec engagement requested; critical follow-up needed immediately."
+    },
+    {
+      "rank": 4,
+      "account_id": "A012",
+      "account_name": "Lumen Energy",
+      "priority": "P0",
+      "contract_value": "190000",
+      "renewal_date": "2026-08-05",
+      "reason": "$190K enterprise contract, WATCH status, renewal in 60 days, NPS 4, 8 support tickets, stagnant users, and weak CSM engagement\u2014high-value account at imminent risk."
+    },
+    {
+      "rank": 5,
+      "account_id": "A014",
+      "account_name": "Northstar Travel",
+      "priority": "P0",
+      "contract_value": "83000",
+      "renewal_date": "2026-05-20",
+      "reason": "$83K contract renews in 14 days (overdue from 2026-05-20), AT_RISK with 19-point health drop, NPS 3, and unresolved mobile adoption issue\u2014immediate action critical."
+    },
+    {
+      "rank": 6,
+      "account_id": "A001",
+      "account_name": "Acme Retail",
+      "priority": "P1",
+      "contract_value": "42000",
+      "renewal_date": "2026-07-15",
+      "reason": "$42K contract, AT_RISK renewal in 39 days with 9-point health drop, 22% user decline, NPS 6, and adoption gaps\u2014needs urgent engagement this week."
+    },
+    {
+      "rank": 7,
+      "account_id": "A010",
+      "account_name": "Juniper Manufacturing",
+      "priority": "P1",
+      "contract_value": "74000",
+      "renewal_date": "2026-07-02",
+      "reason": "$74K contract, AT_RISK with 5-point health drop, 29% feature user decline, NPS 5, unresolved issues, renewal in 26 days\u2014act immediately to stabilize."
+    },
+    {
+      "rank": 8,
+      "account_id": "A004",
+      "account_name": "DeltaEd Services",
+      "priority": "P1",
+      "contract_value": "18000",
+      "renewal_date": "2026-08-20",
+      "reason": "$18K AT_RISK contract with catastrophic 19-point health drop, 60% key-feature collapse, champion departure, renewal in 75 days\u2014intervention needed to prevent early churn."
+    },
+    {
+      "rank": 9,
+      "account_id": "A016",
+      "account_name": "Pioneer Biotech",
+      "priority": "P1",
+      "contract_value": "69000",
+      "renewal_date": "2026-06-18",
+      "reason": "$69K contract, WATCH status, renewal in 12 days with 10% user decline, rising support volume, and NPS 7\u2014address friction points before renewal."
+    },
+    {
+      "rank": 10,
+      "account_id": "A017",
+      "account_name": "Quartz Media",
+      "priority": "P1",
+      "contract_value": "16000",
+      "renewal_date": "2026-07-22",
+      "reason": "$16K AT_RISK contract, 18-point health drop, 57% feature collapse, NPS 2, renewal in 46 days, and stale CSM contact\u2014salvage attempt required."
+    },
+    {
+      "rank": 11,
+      "account_id": "A015",
+      "account_name": "Orchid Telecom",
+      "priority": "P2",
+      "contract_value": "300000",
+      "renewal_date": "2026-11-01",
+      "reason": "$300K contract with high expansion signal and modest health recovery, but WATCH status, NPS 6, integrations concern, and flat adoption\u2014monitor integrations roadmap alignment."
+    },
+    {
+      "rank": 12,
+      "account_id": "A006",
+      "account_name": "Futura Robotics",
+      "priority": "P2",
+      "contract_value": "65000",
+      "renewal_date": "2026-09-30",
+      "reason": "$65K HEALTHY account with strong growth (+27% users, NPS 8, high expansion signal), but renewal is 116 days out\u2014nurture for expansion this quarter."
+    },
+    {
+      "rank": 13,
+      "account_id": "A011",
+      "account_name": "Keystone Legal",
+      "priority": "P2",
+      "contract_value": "56000",
+      "renewal_date": "2026-12-15",
+      "reason": "$56K HEALTHY account with strong growth (+23% users, NPS 8, high expansion signal), renewal in 192 days\u2014proactive expansion play for Q3."
+    },
+    {
+      "rank": 14,
+      "account_id": "A018",
+      "account_name": "Redwood Cloud",
+      "priority": "P2",
+      "contract_value": "260000",
+      "renewal_date": "2026-10-30",
+      "reason": "$260K largest HEALTHY contract with excellent trajectory (+7 health, NPS 9, high expansion), renewal in 146 days\u2014strategic upsell opportunity but no immediate risk."
+    },
+    {
+      "rank": 15,
+      "account_id": "A003",
+      "account_name": "Cobalt Health",
+      "priority": "P2",
+      "contract_value": "210000",
+      "renewal_date": "2026-12-01",
+      "reason": "$210K HEALTHY account with outstanding metrics (NPS 9, +21% growth, high expansion signal), renewal in 179 days\u2014monitor and nurture for premium upsell."
+    },
+    {
+      "rank": 16,
+      "account_id": "A009",
+      "account_name": "Indigo Studios",
+      "priority": "P3",
+      "contract_value": "12000",
+      "renewal_date": "2026-10-02",
+      "reason": "$12K SMB WATCH account with low contract value, modest health decline, NPS 6\u2014standard monitoring cadence sufficient."
+    },
+    {
+      "rank": 17,
+      "account_id": "A013",
+      "account_name": "Mosaic Labs",
+      "priority": "P3",
+      "contract_value": "15000",
+      "renewal_date": "2026-09-10",
+      "reason": "$15K HEALTHY low-value account with excellent metrics (NPS 10, zero tickets), renewal in 126 days\u2014no action needed."
+    },
+    {
+      "rank": 18,
+      "account_id": "A007",
+      "account_name": "GreenLeaf Foods",
+      "priority": "P3",
+      "contract_value": "22000",
+      "renewal_date": "2026-11-15",
+      "reason": "$22K HEALTHY stable account, zero support friction, moderate adoption growth, renewal in 162 days\u2014routine check-in sufficient."
+    }
+  ]
+}

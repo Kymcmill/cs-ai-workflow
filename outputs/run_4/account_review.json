@@ -1,0 +1,267 @@
+{
+  "assessments": [
+    {
+      "account_id": "A001",
+      "account_name": "Acme Retail",
+      "status": "AT_RISK",
+      "signals": [
+        "Health score dropped 9 points (81\u219272) in recent period",
+        "Active users declined 24 points over 2 weeks (106\u219282, -23%)",
+        "Key feature users dropped 15 points (40\u219225, -37%)",
+        "NPS score critically low at 6",
+        "Support tickets elevated at 4 in 30 days",
+        "Adoption drop in reporting module noted by CSM",
+        "Expansion signal low; renewal 15 months out but flagged at-risk"
+      ],
+      "summary": "Acme Retail shows compounding disengagement across users and features with accelerating decline velocity. Health score trajectory, shrinking power-user cohort (-37%), and low NPS (6) combined with at-risk renewal note indicate elevated churn risk. Immediate CSM outreach required to diagnose reporting module friction and re-engage user base."
+    },
+    {
+      "account_id": "A002",
+      "account_name": "BrightPath Logistics",
+      "status": "WATCH",
+      "signals": [
+        "Health score dropped 8 points (69\u219261) in recent period",
+        "7 support tickets in 30d with multiple unresolved integration issues",
+        "NPS score critically low at 4",
+        "Key feature adoption at 45.6% (117-118 of 265 active users) shows limited core value realization",
+        "Flat usage trend with no growth trajectory despite Enterprise segment and $128k ACV",
+        "Last CSM contact 6 days ago; no documented resolution plan for open integration blockers"
+      ],
+      "summary": "BrightPath Logistics shows deteriorating health driven by unresolved technical debt (integrations) and weak NPS, despite stable user counts. Flat usage and low feature adoption suggest customers are not fully activated. Renewal in 24 months is not immediately at risk, but trajectory requires urgent intervention on integration resolution and adoption lift to prevent further score erosion."
+    },
+    {
+      "account_id": "A003",
+      "account_name": "Cobalt Health",
+      "status": "HEALTHY",
+      "signals": [
+        "Health score +3 (85\u219288)",
+        "Active users +21% over 14 days (243\u2192294)",
+        "Key feature adoption +24% (132\u2192164)",
+        "NPS 9 (strong)",
+        "1 support ticket in 30d (low friction)",
+        "High expansion signal with analytics team interest"
+      ],
+      "summary": "Cobalt Health is expanding usage across multiple cohorts with consistent week-over-week growth. Strong NPS and minimal support burden indicate high satisfaction. Renewal not at risk (20 months out). Monitor for expansion upsell opportunity."
+    },
+    {
+      "account_id": "A004",
+      "account_name": "DeltaEd Services",
+      "status": "AT_RISK",
+      "signals": [
+        "Health score dropped 19 points (73\u219254) in one period",
+        "Active users declined 40% over 3 weeks (25\u219215)",
+        "Key feature users dropped 60% (10\u21924)",
+        "Champion departed; no replacement identified",
+        "NPS score critically low at 3",
+        "5 support tickets in 30 days without traction",
+        "Last CSM contact 14+ days old; no recent engagement planned",
+        "Renewal 16 months out but usage trajectory unsustainable"
+      ],
+      "summary": "DeltaEd is in acute decline post-champion departure. Usage contraction (40% active user drop, 60% power-user erosion) combined with tanked health score and detached NPS signal loss of product fit or organizational change. Without immediate CSM intervention and stakeholder re-engagement, this $18K SMB account risks churn at 2026-08 renewal."
+    },
+    {
+      "account_id": "A005",
+      "account_name": "Evergreen Finance",
+      "status": "AT_RISK",
+      "signals": [
+        "Health score dropped 9 points (76\u219267) in one cycle",
+        "Active users declined 14% over 2 weeks (299\u2192255)",
+        "Key feature users down 11% (102\u219291)",
+        "NPS score critically low at 5",
+        "Product usage trend declining across all recent events",
+        "Renewal in ~1 month with exec sponsor concern flagged",
+        "3 support tickets in 30d suggests unresolved friction"
+      ],
+      "summary": "Evergreen Finance showing accelerating disengagement ahead of May renewal. User base and feature adoption contracting; health score decline coupled with minimal NPS indicates satisfaction erosion. Exec sponsor already requested usage review. Immediate CSM intervention required to diagnose root cause and stabilize before renewal decision point."
+    },
+    {
+      "account_id": "A006",
+      "account_name": "Futura Robotics",
+      "status": "HEALTHY",
+      "signals": [
+        "Health score +5 (77\u219282)",
+        "Active users +27% over 14 days (77\u219298)",
+        "Key feature adoption +28% (42\u219254 users)",
+        "NPS 8",
+        "Only 2 support tickets in 30d",
+        "High expansion signal flagged"
+      ],
+      "summary": "Futura Robotics shows strong momentum across all health indicators. Consistent week-over-week user growth, rising feature adoption, and positive sentiment position this account for expansion. CSM should schedule premium-feature discovery call to capitalize on high adoption trajectory and expansion readiness."
+    },
+    {
+      "account_id": "A007",
+      "account_name": "GreenLeaf Foods",
+      "status": "HEALTHY",
+      "signals": [
+        "Health score 76 (down 2 pts from 78, minor decline)",
+        "Zero support tickets in 30 days",
+        "NPS 7 indicates passive satisfaction",
+        "Flat product usage trend maintained across 3 weeks",
+        "Key feature adoption up to 10 users (from 6), +67% growth",
+        "Active user base stable 20-23 range",
+        "Medium expansion signal present",
+        "Renewal 19 months out, no urgency"
+      ],
+      "summary": "GreenLeaf Foods remains stable. Slight health score dip is minor noise; the uptick in key feature users (+67%) and zero support friction signal healthy engagement. No imminent risks. Continue standard cadence."
+    },
+    {
+      "account_id": "A008",
+      "account_name": "Harbor Insurance",
+      "status": "AT_RISK",
+      "signals": [
+        "Health score dropped 18 points (66\u219248) in one period",
+        "Active users declined 22% over 14 days (301\u2192245)",
+        "Key feature users down 17% (105\u219287)",
+        "NPS score critically low at 2",
+        "9 support tickets in 30 days with unresolved implementation blockers",
+        "Zero expansion signal",
+        "Last contact 7 days ago; no recent engagement recovery"
+      ],
+      "summary": "Harbor Insurance shows severe contraction across engagement and sentiment metrics. Declining user adoption combined with low NPS and persistent implementation issues pose near-term renewal risk. Immediate CSM intervention required to identify root causes and stabilize usage before summer renewal window."
+    },
+    {
+      "account_id": "A009",
+      "account_name": "Indigo Studios",
+      "status": "WATCH",
+      "signals": [
+        "Health score declined 1 point (70\u219269) despite flat usage",
+        "NPS score critically low at 6 (detractor threshold)",
+        "Key feature adoption volatile: 4\u219212\u21924 users in 3 weeks",
+        "Last CSM contact 5 days ago; no recent engagement pattern documented",
+        "Expansion signal low with no growth indicators"
+      ],
+      "summary": "Indigo Studios shows early warning signs: stagnant health trend, detractor-level satisfaction, and erratic feature adoption. While support volume is light and renewal is 18 months out, low NPS and usage volatility warrant closer monitoring and a re-engagement cadence from Riley Patel to stabilize adoption and prevent drift."
+    },
+    {
+      "account_id": "A010",
+      "account_name": "Juniper Manufacturing",
+      "status": "AT_RISK",
+      "signals": [
+        "Health score declined 5 points (63\u219258) in one period",
+        "Active users dropped 16% over three weeks (104\u219287)",
+        "Key feature users fell 29% (38\u219227) indicating reduced core value adoption",
+        "6 support tickets in 30 days with no resolution trend noted",
+        "NPS score of 5 signals high dissatisfaction",
+        "Usage declining across two departments per CSM notes",
+        "Power-user actions declining consistently week-over-week",
+        "Last contact 2026-04-24; no documented engagement since"
+      ],
+      "summary": "Juniper Manufacturing shows multiple severe decline signals: 5-point health score drop, 16% active user attrition, 29% key feature user loss, and elevated support load. Declining usage across departments coupled with low NPS (5) indicates dissatisfaction with core functionality. Renewal is 14 months out but current trajectory requires immediate intervention by CSM Taylor Chen to diagnose root cause and arrest churn risk."
+    },
+    {
+      "account_id": "A011",
+      "account_name": "Keystone Legal",
+      "status": "HEALTHY",
+      "signals": [
+        "Health score improved 4 points (80\u219284)",
+        "Active users grew 22% over 2 weeks (79\u219297)",
+        "Key feature adoption up 30% (43\u219256 users)",
+        "NPS score 8 indicates strong satisfaction",
+        "Only 1 support ticket in 30 days",
+        "High expansion signal with legal ops inquiring about advanced workflows"
+      ],
+      "summary": "Keystone Legal shows strong health fundamentals with consistent user growth across three weekly snapshots, improving engagement metrics, and high expansion intent. No risk indicators present."
+    },
+    {
+      "account_id": "A012",
+      "account_name": "Lumen Energy",
+      "status": "WATCH",
+      "signals": [
+        "NPS score of 4 (detractor threshold)",
+        "8 support tickets in 30 days with unresolved friction",
+        "Health score plateau at 63 (low for Enterprise)",
+        "Flat usage trend despite $190k contract value",
+        "44% key feature adoption (118/268 users) indicates limited depth"
+      ],
+      "summary": "Lumen Energy shows stable core usage but exhibits classic churn indicators: very low NPS, elevated support burden, and shallow feature penetration. Health score uptick (+3) is marginal. No imminent renewal risk (expires Aug 2026) but trajectory suggests vulnerability without proactive intervention to resolve ticket drivers and expand adoption."
+    },
+    {
+      "account_id": "A013",
+      "account_name": "Mosaic Labs",
+      "status": "HEALTHY",
+      "signals": [
+        "Health score increased 89\u219291",
+        "Active users grew 17\u219222 (+29%) over 2 weeks",
+        "Key feature adoption grew 6\u219211 users (+83%)",
+        "NPS score 10 (top tier)",
+        "Zero support tickets in 30 days",
+        "Weekly login frequency sustained",
+        "Expansion signal: medium",
+        "Renewal 17+ months out"
+      ],
+      "summary": "Mosaic Labs shows strong upward momentum with consistent user growth, expanding feature adoption, and high satisfaction. No friction signals. Candidate for expansion conversation."
+    },
+    {
+      "account_id": "A014",
+      "account_name": "Northstar Travel",
+      "status": "AT_RISK",
+      "signals": [
+        "Health score dropped 19 points (71\u219252) in recent period",
+        "Active users declined 12% over 2 weeks (99\u219287)",
+        "Key feature adoption fell 11% (37\u219233 users)",
+        "NPS score critically low at 3",
+        "4 support tickets in 30 days with unresolved mobile app adoption issue",
+        "Renewal in 26 days with no expansion signal and low engagement"
+      ],
+      "summary": "Northstar Travel shows severe deterioration across engagement, adoption, and sentiment metrics heading into May renewal. Immediate intervention required to prevent churn on $83k contract."
+    },
+    {
+      "account_id": "A015",
+      "account_name": "Orchid Telecom",
+      "status": "WATCH",
+      "signals": [
+        "NPS score of 6 indicates detractor sentiment despite +2 health score movement",
+        "Flat product usage trend with key feature user adoption at 44% (117/267 active users)",
+        "Integrations roadmap concern flagged in notes\u2014unresolved technical blocker",
+        "Last contact 5 days ago; strategic account requires proactive engagement to prevent drift",
+        "High expansion signal present but undermined by low NPS and unaddressed roadmap gaps"
+      ],
+      "summary": "Orchid Telecom shows modest health improvement (+2 points to 79) and stable usage (267 active users), but detractor NPS and an unresolved integrations roadmap concern signal mounting friction. Monitor closely for expansion commitment slippage and schedule roadmap alignment call with Riley Patel within 7 days."
+    },
+    {
+      "account_id": "A016",
+      "account_name": "Pioneer Biotech",
+      "status": "WATCH",
+      "signals": [
+        "Health score +2 points (72\u219274) but still below 80 threshold",
+        "Active users declined 10% over 2 weeks (96\u219286)",
+        "Key feature adoption down 14% (43\u219235 users) despite stable login frequency",
+        "Support tickets: 3 in 30d with rising volume trend noted in CSM comments",
+        "NPS score low at 7 (passable but weak for mid-market)",
+        "Product usage trend flat with no growth momentum despite medium expansion signal"
+      ],
+      "summary": "Pioneer Biotech shows modest health improvement but masks concerning engagement decay. Active user count and key feature adoption are trending down despite weekly login frequency remaining stable\u2014suggests shallow utilization and potential feature-adoption friction. Rising support volume paired with low NPS warrants proactive outreach to identify adoption blockers before renewal in June 2026."
+    },
+    {
+      "account_id": "A017",
+      "account_name": "Quartz Media",
+      "status": "AT_RISK",
+      "signals": [
+        "Health score dropped 18 points (64\u219246) in recent period",
+        "Active users declined 24% over 2 weeks (21\u219216)",
+        "Key feature users collapsed 57% (7\u21923)",
+        "NPS score critically low at 2 (detractor)",
+        "6 support tickets in 30 days suggests unresolved friction",
+        "No CSM contact for 15+ days despite deterioration",
+        "Expansion signal low with no upsell momentum",
+        "Stakeholder ownership unclear per notes"
+      ],
+      "summary": "Quartz Media shows severe engagement collapse with users and feature adoption both declining sharply. The health score drop, detractor NPS, and support ticket volume indicate fundamental product fit or adoption issues. With renewal 16 months out and no recent CSM engagement, immediate intervention required to stabilize usage and clarify internal champion before account drifts further."
+    },
+    {
+      "account_id": "A018",
+      "account_name": "Redwood Cloud",
+      "status": "HEALTHY",
+      "signals": [
+        "Health score increased 7 points (79\u219286)",
+        "Active users grew 19% over 2 weeks (244\u2192290)",
+        "Key feature adoption up 19% (136\u2192162 users)",
+        "NPS 9 indicates strong satisfaction",
+        "2 support tickets in 30d suggests smooth operations",
+        "High expansion signal from platform team",
+        "Weekly login frequency sustained across growth"
+      ],
+      "summary": "Redwood Cloud is a strong Enterprise account with consistent upward momentum. Health score improvement, accelerating user adoption (+46 users in 2 weeks), and high NPS (9) indicate product-market fit and expansion readiness. No risk signals present; renewal is 18+ months out. Recommend proactive expansion conversations."
+    }
+  ]
+}

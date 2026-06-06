@@ -1,0 +1,7 @@
+# Anthropic Python SDK — used by the workflow stages once the stubbed model
+# calls are filled in. Data loading and the token tracker use only the stdlib,
+# so the scaffold runs without any network access today.
+anthropic>=0.49.0
+
+# Loads ANTHROPIC_API_KEY from a local .env during development (optional).
+python-dotenv>=1.0.0

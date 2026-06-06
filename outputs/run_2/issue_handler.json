@@ -1,0 +1,172 @@
+{
+  "handled": [
+    {
+      "ticket_id": "T001",
+      "account_id": "A008",
+      "account_name": "Harbor Insurance",
+      "triage": {
+        "category": "Technical - Authentication/SSO",
+        "severity": "critical",
+        "sentiment": "frustrated",
+        "needs_response": true,
+        "escalate": true,
+        "escalation_reason": "Recurring blocking SSO failure affecting admin users with executive sponsor frustration; renewal at risk with low health score (48)"
+      },
+      "draft_response": "Subject: Re: Ticket T001 \u2013 SSO Blockage for Admin Users [Harbor Insurance]\n\nHi [Executive Sponsor Name],\n\nThank you for flagging this directly \u2014 I want you to know I've personally picked this up and I understand how serious it is. A blocked implementation is not acceptable, and I'm sorry you're in this position.\n\nHere's where things stand right now:\n\nOur support team has confirmed the recurring SSO error affecting your admin users. Given the impact on your implementation timeline, I've escalated this to Critical priority and engaged our senior authentication engineering team to take ownership as of today, April 30th.\n\n**What's happening next:**\n- Our engineering team is actively investigating the root cause of the SSO failures. You will receive a technical status update within **4 business hours**.\n- I've scheduled a working session between your team and our engineers for **tomorrow, May 1st** \u2014 my team will send a calendar invite within the hour. Please let me know if that timing doesn't work and we'll adjust.\n- I'll remain your single point of escalation until this is fully resolved. You can reach me directly at any time.\n\n**What I need from you (if not already shared with support):**\n- The specific error messages or codes your admins are seeing\n- Your SSO provider and any recent configuration changes on your end\n\nI recognize your renewal is in June and your health score with us reflects that this relationship needs attention right now. Resolving this blocker is my top priority this week.\n\nI'll be back in touch by end of day today with a confirmed timeline from engineering.\n\nMorgan Lee\nCustomer Success Manager\n[Contact details]"
+    },
+    {
+      "ticket_id": "T002",
+      "account_id": "A002",
+      "account_name": "BrightPath Logistics",
+      "triage": {
+        "category": "technical_integration",
+        "severity": "high",
+        "sentiment": "concerned",
+        "needs_response": true,
+        "escalate": true,
+        "escalation_reason": "Recurring integration failures (3x this week) on Enterprise account with declining health score; requires technical investigation and CSM coordination ahead of renewal window"
+      },
+      "draft_response": "Hi [Customer Name],\n\nThank you for reaching out, and I want to be upfront: three sync failures in a single week is not acceptable, and I understand why you're concerned. I'm Taylor Chen, your CSM, and I'm personally looped in on this alongside our engineering team.\n\nHere's where we stand right now:\n\n**What we have:** Our frontline team has captured the logs from all three failure events. **What we don't have yet:** A confirmed root cause. I won't speculate on the cause before we have that answer, because I want to give you accurate information rather than a premature explanation.\n\n**What's happening next:**\n- The logs are being escalated to our integration engineering team today as a high-severity issue \u2014 this ticket is not sitting in a queue.\n- Our team will complete an initial root-cause analysis by **end of day tomorrow, April 30th**. I will send you a written summary of findings as soon as that is in hand, regardless of whether we have a full fix ready.\n- If the analysis points to a configuration issue on our side, we will push a fix immediately. If it requires a patch, I will give you a concrete timeline at that point.\n\n**In the meantime:** Please let us know if you have a sync scheduled in the next 24 hours that is business-critical. If so, I can arrange for our team to manually monitor it in real time so you're not flying blind.\n\nI know your operations depend on this integration running reliably, and I take that seriously. You'll hear from me by EOD tomorrow with a clear update.\n\nBest,\nTaylor Chen\nCustomer Success Manager"
+    },
+    {
+      "ticket_id": "T003",
+      "account_id": "A014",
+      "account_name": "Northstar Travel",
+      "triage": {
+        "category": "Product Bug - Mobile Onboarding",
+        "severity": "high",
+        "sentiment": "negative",
+        "needs_response": true,
+        "escalate": true,
+        "escalation_reason": "Critical renewal risk: mobile onboarding bug blocking user adoption 22 days before renewal date on high-value $83k contract with declining health score of 52"
+      },
+      "draft_response": "Hi [Admin Name],\n\nThank you for flagging this \u2014 I want to be upfront that we're taking this seriously. I've reviewed ticket T003 and I understand your mobile users are hitting a blocker during onboarding, which is a significant disruption and not the experience Northstar Travel should be having.\n\nHere's where things stand right now:\n\n**What's been identified:** Our triage team has classified this as a product bug specifically affecting the mobile onboarding flow. This has been escalated beyond standard medium-severity handling given the direct impact on your users.\n\n**What's happening next:** I've personally flagged this to our engineering team with a request for a root cause assessment by end of business tomorrow, April 29. Once we have that, I'll be able to give you a concrete fix timeline \u2014 I won't leave you with a vague 'we're working on it.'\n\n**In the meantime:** If there's a specific onboarding step where users are consistently getting stuck, please send that detail my way. A screenshot or error message (if visible) would help engineering narrow this down faster and potentially shorten the resolution timeline.\n\nI recognize your renewal is coming up in May, and I don't want an unresolved bug hanging over that conversation. My commitment is to keep you updated at least every 24 hours until this is closed.\n\nI'll be your single point of contact on this \u2014 reach me directly at any time.\n\nBest,\nMorgan Lee\nCustomer Success Manager, Northstar Travel"
+    },
+    {
+      "ticket_id": "T004",
+      "account_id": "A010",
+      "account_name": "Juniper Manufacturing",
+      "triage": {
+        "category": "usage_analytics",
+        "severity": "medium",
+        "sentiment": "neutral",
+        "needs_response": true,
+        "escalate": true,
+        "escalation_reason": "Health score declining (58) with mid-market renewal 14 months away; usage drop warrants CSM investigation for churn risk"
+      },
+      "draft_response": "Hi [Power User Name],\n\nThank you for flagging this \u2014 I've reviewed ticket T004 and wanted to reach out directly.\n\nOur team has confirmed there is a measurable drop in your reporting module usage, and I want to make sure we get to the bottom of what's driving it together. A dip like this can stem from a few different things \u2014 a change in who's logging in, a workflow shift, a UI update that altered familiar navigation, or in some cases a technical anomaly in how events are being captured. None of those are a \"just ignore it\" situation, so your instinct to investigate is exactly right.\n\nHere's what's happening next:\n\n**Right now:** I'm pulling a detailed usage breakdown for your account covering the past 60 days \u2014 specifically isolating the reporting module \u2014 to pinpoint when the drop started and whether it's tied to specific users, feature areas, or session patterns.\n\n**By end of day Thursday (April 30):** I'll share that data with you directly along with my read on the likely cause. If it points to a product or data issue, I'll have engineering looped in before that call.\n\n**This week:** I'd like to schedule a 30-minute working session with you to walk through the findings and make sure you're confident interpreting the dashboard going forward. Would Thursday afternoon or Friday morning work?\n\nGiven your role as a power user, your visibility into these trends is genuinely valuable \u2014 I want to make sure you have full clarity here, not just a one-line answer.\n\nI'll be in touch Thursday. Feel free to reply here if anything else comes up in the meantime.\n\nBest,\nTaylor Chen\nCustomer Success Manager"
+    },
+    {
+      "ticket_id": "T005",
+      "account_id": "A012",
+      "account_name": "Lumen Energy",
+      "triage": {
+        "category": "enablement",
+        "severity": "low",
+        "sentiment": "neutral",
+        "needs_response": true,
+        "escalate": false,
+        "escalation_reason": ""
+      },
+      "draft_response": "Hi [Customer Name],\n\nThank you for reaching out on ticket T005. I'm Riley Patel, your Customer Success Manager at Lumen Energy, and I wanted to personally follow up on your advanced permissions questions.\n\nGood news: this is squarely an enablement issue and there's no underlying product problem to troubleshoot. That said, I want to make sure you have clear, actionable answers rather than leaving you to piece things together on your own.\n\nHere's what I'm doing right now:\n\n1. **Reviewing your specific questions** \u2014 I'm going through each how-to question you submitted so I can tailor the guidance to your actual setup, not just point you to generic documentation.\n2. **Scheduling a focused working session** \u2014 I'd like to set up a 45-minute screen-share with you and the relevant team members to walk through the advanced permissions configuration end to end. This tends to be far more efficient than back-and-forth async replies.\n\n**Next step:** I'll send you a calendar invite within 1 business day (by April 28) with a proposed time for that session. If none of the times work, reply here and we'll find an alternative.\n\nIn the meantime, if any of your questions are urgent or blocking active work, please flag that here and I'll prioritize a same-day written response.\n\nAppreciate your patience \u2014 we'll get this sorted quickly.\n\nBest,\nRiley Patel\nCustomer Success Manager, Lumen Energy"
+    },
+    {
+      "ticket_id": "T006",
+      "account_id": "A017",
+      "account_name": "Quartz Media",
+      "triage": {
+        "category": "Adoption & Engagement",
+        "severity": "critical",
+        "sentiment": "negative",
+        "needs_response": true,
+        "escalate": true,
+        "escalation_reason": "Account at risk of churn with low health score (46), no active users, renewal in 14 months\u2014requires immediate CSM intervention to prevent revenue loss"
+      },
+      "draft_response": "Hi Quartz Media team,\n\nThank you for reaching out, and I want to be direct with you: I hear you, and I take this seriously. Hearing that your team has stepped away from the platform is not the outcome we want for you, and I understand the frustration that comes with that.\n\nI'm Morgan Lee, your Customer Success Manager, and I'm personally taking ownership of this alongside our support team (Ticket T006). Here is exactly what happens next:\n\n**What we're doing right now:**\n- I am reviewing your account activity and usage data today to pinpoint where engagement dropped off and why.\n- Our team will identify the specific friction points \u2014 whether that's onboarding gaps, feature confusion, workflow mismatches, or something else entirely \u2014 before we speak.\n\n**What I'm asking from you:**\n- I'd like to schedule a 30-minute call with you and, if possible, one or two members of your team who were using the platform, within the next 2 business days (by April 29). This conversation will shape a concrete reset plan tailored to your team, not a generic one.\n\n**What you can expect after that call:**\n- A written re-engagement plan with specific steps, owners, and timelines delivered within 3 business days of our call.\n\nI won't pretend a reset happens overnight, but I am committed to making sure we address the root cause, not just the symptom. Please reply here with your availability or a preferred contact, and I'll get a calendar invite out immediately.\n\nLooking forward to turning this around with you.\n\nBest,\nMorgan Lee\nCustomer Success Manager"
+    },
+    {
+      "ticket_id": "T007",
+      "account_id": "A005",
+      "account_name": "Evergreen Finance",
+      "triage": {
+        "category": "renewal_request",
+        "severity": "high",
+        "sentiment": "concerned",
+        "needs_response": true,
+        "escalate": true,
+        "escalation_reason": "Executive sponsor renewal request with <45 days to renewal and moderate health score requires immediate CSM attention"
+      },
+      "draft_response": "Subject: RE: Ticket T007 \u2013 Usage Summary for Executive Review\n\nHi [Executive Sponsor Name],\n\nThank you for reaching out, and I completely understand the urgency here. With your renewal coming up on May 28th, having a clear picture of platform usage in hand well before then is entirely reasonable \u2013 and frankly something I want to make sure we get right.\n\nI'm Morgan Lee, your Customer Success Manager at Evergreen Finance, and I'm picking this up personally given the Friday deadline and the importance of your upcoming renewal.\n\nHere's what I'm doing right now:\n\n- I'm pulling your full usage data across all licensed seats and core product features as of today, April 26th.\n- I'll compile a clean executive summary that covers adoption trends, active user counts, feature utilization, and any notable activity highs or lows over your contract period.\n- The report will be in your inbox by end of business Thursday, April 30th \u2013 one day ahead of your Friday deadline \u2013 to give you time to review and flag any questions before you share it internally.\n\nIf there are specific metrics, teams, or use cases your executive sponsor wants highlighted (for example, ROI indicators or department-level breakdowns), please send those over today and I'll make sure they're front and center in the summary.\n\nI'll also plan to hold 30 minutes on Friday in case you'd like to walk through the data together before your internal discussion. I'll send a calendar invite shortly \u2013 feel free to decline if it's not needed.\n\nYou have my direct attention on this. Talk soon.\n\nBest,\nMorgan Lee\nCustomer Success Manager\nEnterprise Accounts"
+    },
+    {
+      "ticket_id": "T008",
+      "account_id": "A004",
+      "account_name": "DeltaEd Services",
+      "triage": {
+        "category": "onboarding",
+        "severity": "high",
+        "sentiment": "neutral",
+        "needs_response": true,
+        "escalate": true,
+        "escalation_reason": "Key stakeholder departure creates renewal risk with new admin unfamiliar with platform; health score already declining (54)"
+      },
+      "draft_response": "Hi [New Admin Name],\n\nWelcome to DeltaEd Services \u2014 and thank you for reaching out. I understand you've stepped into a new role following a team transition, and I want to make sure you feel fully supported from day one.\n\nI'm Riley Patel, your Customer Success Manager, and I'm personally taking ownership of getting you up to speed. Here's exactly what I'm putting in motion:\n\n1. **Onboarding package** \u2014 I'm pulling together a tailored set of materials specific to how DeltaEd has your platform configured, including admin guides, workflow documentation, and any custom setup notes from your account history. You'll have these in your inbox within 1 business day.\n\n2. **1:1 onboarding call** \u2014 I'd like to schedule a 30\u201345 minute walkthrough with you this week or early next to walk through the platform hands-on, answer your questions directly, and make sure you know how to reach the right resources going forward. I'll send a calendar invite with a few time options \u2014 please grab whichever works best for you.\n\n3. **Ongoing support** \u2014 You'll have direct access to me as your primary point of contact throughout this transition. No need to start from scratch with each request.\n\nTransitions like this can feel like a lot to absorb quickly, so please don't hesitate to flag anything \u2014 no question is too small. My goal is to make sure you feel confident and fully equipped in your new role.\n\nLooking forward to connecting soon.\n\nWarm regards,\nRiley Patel\nCustomer Success Manager\n[Contact details]"
+    },
+    {
+      "ticket_id": "T009",
+      "account_id": "A015",
+      "account_name": "Orchid Telecom",
+      "triage": {
+        "category": "product_inquiry",
+        "severity": "medium",
+        "sentiment": "neutral",
+        "needs_response": true,
+        "escalate": true,
+        "escalation_reason": "Strategic enterprise account with roadmap dependency; CSM engagement needed to maintain relationship and address platform team concerns"
+      },
+      "draft_response": "Hi [Platform Team Contact],\n\nThank you for reaching out on ticket T009 \u2014 I appreciate your patience, and I want to make sure we're giving you the clarity you need on the integration roadmap.\n\nI understand your team has a dependency on upcoming integration milestones, and getting a clear, reliable picture of what's coming and when is entirely reasonable \u2014 especially as you plan your own platform roadmap.\n\nHere's where things stand and what I'm doing right now:\n\n**What I'm doing:** I'm pulling together the current integration roadmap details from our Product team, specifically scoped to the areas most relevant to Orchid Telecom's use case. I want to make sure I'm giving you accurate timelines rather than placeholder estimates.\n\n**Who's involved:** I've flagged this directly with our Product team and will have a consolidated roadmap summary \u2014 including planned release windows and any known dependencies or constraints \u2014 ready to share with you.\n\n**Next step and timeframe:** I'll have a written summary to you by **end of day Wednesday, April 29th**. If there's appetite for a live walkthrough with our Product team to discuss specifics and answer questions in real time, I can arrange that for the following week \u2014 just let me know and I'll coordinate schedules.\n\nIf there are specific integration points or use cases that are highest priority for your team right now, please share those ahead of our sync so I can make sure those are front and center in the discussion.\n\nTalk soon,\nRiley Patel\nCustomer Success Manager"
+    },
+    {
+      "ticket_id": "T010",
+      "account_id": "A001",
+      "account_name": "Acme Retail",
+      "triage": {
+        "category": "Data Export/Reporting",
+        "severity": "high",
+        "sentiment": "frustrated",
+        "needs_response": true,
+        "escalate": true,
+        "escalation_reason": "Declining reporting adoption combined with data accuracy issue risks engagement and renewal for mid-market account 3+ months pre-renewal"
+      },
+      "draft_response": "Hi [Customer Name],\n\nThank you for reaching out about ticket T010 \u2014 I completely understand the frustration here, especially when you're relying on dashboard exports to make timely decisions.\n\nI've reviewed the details and want to be straightforward with you: this is being treated as a high-priority issue on our end. Here's where things stand:\n\n**What we know:** Your dashboard exports are not reflecting recent data, and we've flagged this as a data pipeline or export sync issue specific to your account (A001). This is not expected behavior.\n\n**What's happening right now:** Our support engineering team has been looped in and is actively investigating the root cause \u2014 specifically whether this is tied to a processing delay, a configuration issue on your data export settings, or a broader platform incident. I, Taylor Chen, am personally tracking this alongside the technical team.\n\n**What to expect next:** You will receive a technical update within **24 hours** (by end of day April 25) with either a confirmed root cause or interim workaround so your team isn't blocked. If we identify a fix sooner, we'll reach out immediately.\n\n**In the meantime:** If there are specific date ranges or report types most critical to your operations right now, please reply here and I'll work with the team to prioritize pulling that data manually if needed.\n\nI know reporting adoption is important for your team's workflow, and I don't want this issue to create further disruption. We're on it.\n\nTaylor Chen\nCustomer Success Manager, Acme Retail"
+    },
+    {
+      "ticket_id": "T011",
+      "account_id": "A006",
+      "account_name": "Futura Robotics",
+      "triage": {
+        "category": "product_inquiry",
+        "severity": "low",
+        "sentiment": "positive",
+        "needs_response": true,
+        "escalate": true,
+        "escalation_reason": "Expansion signal from mid-market account\u2014route to CSM Riley Patel for upsell opportunity discussion"
+      },
+      "draft_response": "Hi [Customer Name],\n\nThank you for reaching out about ticket T011 \u2014 great to hear from you, and I'm glad you're exploring what's possible with our premium automation features.\n\nTo give you a clear and accurate picture of where your current limits stand and what options are available to Futura Robotics, I'm looping in your CSM Riley Patel directly on this thread. Riley knows your setup well and is best placed to walk you through the specific thresholds tied to your plan, along with any expansion options that might be a good fit based on how you're using the platform today.\n\nHere's what happens next:\n- **Riley will reach out to you within 1 business day** to schedule a focused 20\u201330 minute call or provide a written summary of the automation feature limits and any relevant upgrade paths.\n- If there's anything specific you'd like covered in advance \u2014 for example, particular workflows, volume thresholds, or features you're evaluating \u2014 feel free to reply here and we'll make sure Riley comes prepared.\n\nWe want to make sure you're getting full value from the platform, and this is exactly the kind of conversation worth having. Talk soon.\n\nBest,\nCustomer Success Team\n(On behalf of Riley Patel, CSM \u2014 Futura Robotics)"
+    },
+    {
+      "ticket_id": "T012",
+      "account_id": "A003",
+      "account_name": "Cobalt Health",
+      "triage": {
+        "category": "product_guidance",
+        "severity": "low",
+        "sentiment": "positive",
+        "needs_response": true,
+        "escalate": true,
+        "escalation_reason": "Expansion opportunity with enterprise account; route to CSM Morgan Lee for strategic engagement and upsell potential"
+      },
+      "draft_response": "Hi [Analytics Team Contact],\n\nThank you for reaching out \u2014 it's great to hear that Cobalt Health is expanding into a new department, and we're glad you're being proactive about setting things up the right way from the start.\n\nI've reviewed your request (Ticket T012) and flagged this as a product guidance engagement. Here's what happens next:\n\n**What we're doing:** I'm pulling together a best-practice configuration guide specifically tailored to department-level analytics setups based on how your existing teams are already using the platform. I'll also loop in our Solutions Engineering team to validate the recommended setup against your current data architecture.\n\n**What you can expect:** I'll have an initial best-practice document and a proposed setup checklist over to you within **3 business days** (by April 28). From there, I'd suggest a 30-minute working session to walk through it together and answer any configuration questions before you go live \u2014 happy to schedule that at the same time.\n\n**In the meantime:** If you can share the following, it'll help me tailor the guidance more precisely:\n- Approximate team size for the new department\n- Key metrics or report types they'll need on day one\n- Whether this department needs separate access controls or can share permissions with an existing group\n\nYou're in good hands here \u2014 looking forward to making this a smooth launch for the new team.\n\nBest,\nMorgan Lee\nCustomer Success Manager, Cobalt Health"
+    }
+  ]
+}

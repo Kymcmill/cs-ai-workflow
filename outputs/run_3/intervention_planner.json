@@ -1,0 +1,192 @@
+{
+  "plans": [
+    {
+      "account_id": "A008",
+      "account_name": "Harbor Insurance",
+      "priority": "P0",
+      "objective": "Secure Harbor Insurance renewal ($240K, due in 6 days) by demonstrating immediate crisis ownership and unblocking the SSO implementation issue that is driving user disengagement, NPS collapse, and support ticket volume.",
+      "play": "Emergency Renewal Stabilization + Technical Escalation",
+      "steps": [
+        "[CSM - Today] Call VP Ops and Admin Lead directly to acknowledge the SSO blocker, apologize for the unresolved state, and confirm that this is now a named escalation with executive sponsorship on our side \u2014 do not delegate this outreach.",
+        "[CSM + Support Lead - Today] Pull all 9 open support tickets, identify the SSO-related root causes, and create a consolidated escalation case with a committed resolution timeline (48-hour target) to share with Harbor during the call.",
+        "[CSM + Engineering/TAM - Within 24hrs] Assign a dedicated technical resource to Harbor's SSO configuration issue; schedule a working session with Harbor's Admin Lead to make live progress rather than email updates.",
+        "[CSM + Account Executive - Within 24hrs] Align internally on renewal negotiation posture: prepare a short-term goodwill gesture (e.g., SLA credit, implementation hours, or 30-day extension window) contingent on Harbor's willingness to renew pending SSO resolution, to be offered if the customer expresses churn intent.",
+        "[CSM - Within 48hrs] Send Harbor VP Ops a written escalation summary documenting: the SSO resolution plan, ticket closure timeline, dedicated technical owner, and a 30/60/90 day recovery roadmap showing what full adoption looks like post-fix.",
+        "[CSM + AE - Day 3-4] Conduct an executive alignment call with Harbor's VP Ops and any available economic buyer to formally present the recovery plan, address renewal paperwork, and request a verbal commitment or signed LOI before the June 12 date.",
+        "[CSM - Day 5] Confirm renewal signature path with AE; if not signed, escalate to CSM leadership and engage Harbor's executive sponsor for a direct peer-level conversation to close."
+      ],
+      "owner": "CSM",
+      "timing": "Immediate \u2014 all steps initiated within 24 hours; renewal must be addressed before June 12, 2026 (6 days from now)"
+    },
+    {
+      "account_id": "A014",
+      "account_name": "Northstar Travel",
+      "priority": "P0",
+      "objective": "Secure $83K renewal by resolving mobile app adoption blockers and re-engaging the admin and regional manager before the May 20 deadline \u2014 stopping the health score freefall and converting a detractor NPS-3 account into a stable renew.",
+      "play": "At-Risk Renewal Rescue: Mobile Adoption Blocker Resolution + Executive Re-engagement",
+      "steps": [
+        "[CSM - Today] Call the Admin directly to acknowledge the overdue mobile onboarding plan promised on Apr 16, apologize for the gap, and set a 30-min working session within 48 hours to walk through it live \u2014 do not send an email first, call.",
+        "[CSM - Within 48 hrs] Run a hands-on mobile onboarding session with the Admin and at least 2 field-team leads: screen-share the exact friction points flagged in the 4 support tickets, resolve in real time, and document the 3 highest-impact fixes needed from Product.",
+        "[CSM - Within 48 hrs] Escalate the 3 mobile friction issues to the Product/Support team as a P0 blocker tied to an $83K renewal \u2014 request a written resolution timeline by EOW to share with the customer.",
+        "[CSM + CSM Manager - Day 3] Schedule an executive check-in with the Regional Manager: frame it as a progress review, not a renewal call. Share a concrete 2-week adoption recovery plan, present the support ticket resolutions, and surface the renewal conversation naturally only after demonstrating momentum.",
+        "[CSM - Day 3-5] Deliver the mobile onboarding plan (overdue from Apr 16 call) as a polished, step-by-step guide tailored to the field-team use case \u2014 include success metrics so the Admin can self-report progress.",
+        "[CSM - Day 5-7] Identify the 7 users who dropped off from the key feature cohort (37\u219230) and send a targeted re-activation campaign via the Admin: a short how-to video or live micro-training session focused on the specific feature tied to field-team goals.",
+        "[CSM - Day 7] Send a mid-point health check email to the Admin summarizing: tickets resolved, users re-activated, adoption trend. Make the renewal ask explicit \u2014 propose a 30-min renewal discussion in the same note.",
+        "[CSM + Sales/AE - Day 10] Joint renewal call with Admin and Regional Manager: present health score recovery data, confirm renewal terms, and address any commercial concerns. Do not introduce expansion \u2014 stabilize the base first.",
+        "[CSM - Day 12] Follow up with written renewal summary and contract for signature, targeting close by May 16 \u2014 4 days before the May 20 renewal date."
+      ],
+      "owner": "CSM",
+      "timing": "Immediate \u2014 Day 1 action required today; renewal close target May 16, 2026 (4 days before deadline)"
+    },
+    {
+      "account_id": "A005",
+      "account_name": "Evergreen Finance",
+      "priority": "P0",
+      "objective": "Rescue overdue $175K renewal at Evergreen Finance by resolving exec sponsor's ROI concerns, reversing the 14.4% user decline, and converting a critically low NPS-5 into a defensible renewal signature within 7 days.",
+      "play": "Executive Renewal Recovery \u2014 ROI-Led Re-engagement with Adoption Triage",
+      "steps": [
+        "[CSM] TODAY: Draft a concise 1-page ROI value snapshot for the exec sponsor, anchoring on outcomes from April 23 follow-up ask \u2014 quantify time saved, transactions processed, or revenue-linked workflows enabled; do not lead with feature counts",
+        "[CSM] DAY 1: Email exec sponsor and RevOps lead directly referencing the April 23 renewal check-in, attach ROI snapshot, and request a 30-min call within 48 hours to walk through findings and address the renewal overdue status proactively",
+        "[CSM + AE] DAY 2: Internally align on commercial flexibility options (e.g., short-term extension, payment terms) in case exec uses overdue status as leverage \u2014 get pre-approval from leadership before the call",
+        "[CSM] DAY 2-3: Pull usage data to identify the 44 users who dropped off (299\u2192255) and the 11 feature users lost (102\u219291); segment by team or department to diagnose whether this is an onboarding gap, a product friction point, or a deliberate pullback",
+        "[CSM] DAY 3: On exec call, present ROI snapshot, acknowledge the overdue renewal directly, and ask two diagnostic questions: (1) What would make renewal a clear yes internally? (2) Are there specific teams or workflows where value has not landed?",
+        "[CSM] DAY 4: Based on exec call output, schedule a working session with RevOps lead and top 2-3 power users to re-activate dropped features and identify quick wins that can be demonstrated before formal renewal sign-off",
+        "[CSM] DAY 5: Send exec sponsor a brief written recap of the call, a 2-week adoption recovery plan, and a proposed renewal signing date \u2014 make it easy for them to say yes with minimal internal re-selling required",
+        "[CSM Manager] DAY 7: If no renewal commitment received, escalate to executive sponsorship from our side \u2014 VP CS or CRO outreach to their exec sponsor peer to unblock any political or budget hold-ups"
+      ],
+      "owner": "CSM",
+      "timing": "Immediate \u2014 initiate within 24 hours; target renewal commitment within 7 days given contract is already 9 days overdue"
+    },
+    {
+      "account_id": "A002",
+      "account_name": "BrightPath Logistics",
+      "priority": "P1",
+      "objective": "Resolve all 7 open support tickets (prioritizing integration/sync blockers) and rebuild confidence with BrightPath Logistics stakeholders within 7 days to stabilize health score and secure $128k renewal on 2026-06-30.",
+      "play": "Technical Recovery + Executive Re-Engagement ahead of Renewal",
+      "steps": [
+        "[CSM - Day 1] Break 6-day silence: call the IT Manager directly to acknowledge the sync failures, confirm all 7 open tickets are triaged, and share a written resolution timeline by EOD.",
+        "[Support Lead - Day 1] Pull and review integration logs flagged on 2026-04-18 call; assign a dedicated engineer to the repeated sync failure tickets and set SLA targets (critical tickets resolved within 48h).",
+        "[CSM + Support Engineer - Day 2-3] Host a focused technical working session with BrightPath IT team to walk through root cause of data sync failures, confirm fix progress, and eliminate remaining integration blockers live.",
+        "[CSM - Day 3] Identify and map executive sponsor (VP Ops or equivalent) at BrightPath; draft an executive briefing summarizing issue acknowledgment, resolution steps taken, and commitment to stability.",
+        "[CSM + Account Executive - Day 4] Conduct executive sponsor call: present the incident summary, actions completed, and a forward-looking 90-day success plan; do not lead with renewal\u2014lead with accountability.",
+        "[CSM - Day 5] Deliver a user adoption action plan targeting the 147 non-activated users (currently at 45%/118 of 265); propose a short enablement session to unblock adoption and demonstrate platform value pre-renewal.",
+        "[CSM - Day 6] Confirm all 7 tickets are resolved or have committed closure dates; send a formal written summary to IT Manager and executive sponsor documenting what was fixed and what is in progress.",
+        "[CSM + AE - Day 7] Run a structured renewal readiness check-in: assess NPS sentiment shift, confirm no remaining blockers, and introduce renewal conversation only if health signals have stabilized."
+      ],
+      "owner": "CSM",
+      "timing": "Immediate \u2014 begin Day 1 actions within 24 hours; full recovery sequence completed within 7 days; renewal conversation no later than 2026-06-23 (7 days before 2026-06-30 renewal date)."
+    },
+    {
+      "account_id": "A010",
+      "account_name": "Juniper Manufacturing",
+      "priority": "P1",
+      "objective": "Prevent churn and secure $74k renewal by diagnosing and resolving the report data trust issue driving departmental disengagement, re-activating the 17 lapsed power users, and reversing the NPS from 5 before the 2026-07-02 renewal date.",
+      "play": "At-Risk Save: Technical Trust Restoration + Executive Re-engagement",
+      "steps": [
+        "[CSM] By EOD today: Review the April 24 data freshness investigation \u2014 confirm whether the report export trust issue was resolved or stalled; this is the root blocker blocking re-adoption in at least two departments.",
+        "[CSM + Support Lead] Within 48 hours: Pull all 6 open/recent support tickets, identify if data freshness or report accuracy appears across multiple tickets, and create a consolidated incident summary to present to the customer as evidence of ownership.",
+        "[CSM] Within 48 hours: Reach out directly to the department admin from the April 24 call \u2014 acknowledge the gap in follow-through since April 24, present what has been found on the data freshness issue, and schedule an on-site or video working session within 7 days.",
+        "[CSM + Solutions Engineer] Within 7 days: Run a joint working session with the department admin and at least one additional department stakeholder \u2014 demonstrate a live fix or clear workaround for the report export issue, walk through data freshness pipeline so trust can be re-established with evidence.",
+        "[CSM] Within 7 days of working session: Identify the 11 lapsed power users (38 down to 27) by department, coordinate with the admin to assign a re-onboarding touchpoint or internal champion to pull them back into active workflows.",
+        "[CSM] Within 14 days: Conduct a formal Executive Business Review with economic buyer \u2014 present health trend, remediation steps taken, roadmap relevance to manufacturing use case, and frame renewal conversation with a clear value recap tied to their reporting and operational goals.",
+        "[CSM] Within 21 days: Send a targeted NPS recovery outreach to key users who previously responded \u2014 acknowledge issues, share what changed, and solicit updated sentiment to track recovery ahead of renewal.",
+        "[CSM] 30 days out from renewal (by 2026-06-02): Deliver formal renewal proposal with any applicable loyalty or multi-year incentive, ensuring all technical blockers are confirmed resolved and at least 2 executive stakeholders are aligned."
+      ],
+      "owner": "CSM",
+      "timing": "Immediate \u2014 intervention must begin within 24 hours given 26-day renewal window and 63-day engagement gap since last contact"
+    },
+    {
+      "account_id": "A001",
+      "account_name": "Acme Retail",
+      "priority": "P1",
+      "objective": "Recover reporting module adoption and restore account health to prevent churn at $42k renewal on 2026-07-15 by resolving the dashboard export blocker, re-engaging disengaged users, and converting the detractor NPS (6) into a neutral or promoter before renewal window closes",
+      "play": "At-Risk Rescue: Blocker Resolution + Adoption Recovery",
+      "steps": [
+        "[CSM - Day 1] File urgent internal escalation ticket with Product/Engineering specifically for the missing dashboard exports issue raised by Operations lead on 2026-04-21; attach support ticket history from the last 30 days as context and request a resolution ETA within 48 hours",
+        "[CSM - Day 2] Schedule executive sponsor call with Acme Retail's decision-maker (not just Operations lead) to acknowledge the health decline, share a concrete remediation plan, and demonstrate accountability \u2014 frame around the dashboard export fix timeline and a 30-day recovery roadmap",
+        "[CSM + Solutions Engineer - Day 3] Deliver a targeted reporting module enablement session for the 15 users who dropped off (key feature users fell from 40 to 25); use session to walk through any available workarounds for the export gap and identify secondary adoption blockers in the reporting workflow",
+        "[CSM - Day 4] Send a structured follow-up to Operations lead confirming: (1) export fix ETA from engineering, (2) summary of enablement session outcomes, (3) proposed bi-weekly check-in cadence through renewal",
+        "[CSM - Week 2] Run a brief NPS follow-up conversation with the detractor contact to understand root cause of score 6, validate that the export issue resolution is on track, and document any additional friction points preventing re-engagement",
+        "[CSM - Week 3] Confirm dashboard export fix is live; validate with Operations lead that reporting workflow is restored; document user re-engagement metrics (target: key feature users back above 35)",
+        "[CSM - Week 4] Conduct a formal QBR or value review with executive sponsor and Operations lead, presenting before/after adoption metrics, resolved tickets, and a forward-looking success plan tied to renewal terms"
+      ],
+      "owner": "CSM",
+      "timing": "Immediate \u2014 initiate Day 1 actions within 24 hours; full recovery sequence must complete within 30 days given 39-day runway to renewal on 2026-07-15"
+    },
+    {
+      "account_id": "A016",
+      "account_name": "Pioneer Biotech",
+      "priority": "P1",
+      "objective": "Secure the $69k renewal on 2026-06-18 by diagnosing and reversing the active user and feature adoption decline within the next 7 days, before the renewal window closes",
+      "play": "At-Risk Renewal Rescue \u2014 Usage Decline Diagnosis + Executive Alignment",
+      "steps": [
+        "[Taylor Chen \u2014 Day 1] Pull the usage data to identify which 10 users dropped off and which specific key feature went from 40\u219235 adopters; cross-reference with the 3 open support tickets to check for a common friction point or broken workflow",
+        "[Taylor Chen \u2014 Day 1] Reach out to the primary day-to-day contact at Pioneer Biotech via direct email referencing the specific usage data: 'We noticed active usage has dipped over the last two weeks and want to understand what's changed on your end before your renewal on June 18th \u2014 can we get 30 minutes this week?'",
+        "[Taylor Chen \u2014 Day 2-3] Conduct a diagnostic call focused on three questions: (1) What changed in their team or workflows in the last 2-4 weeks? (2) Are the 3 support tickets symptoms of a larger friction point blocking key feature use? (3) Who internally is the renewal decision-maker and are they aware of the current usage drop?",
+        "[Taylor Chen \u2014 Day 3] Escalate to CSM Manager if no response to outreach by Day 2, or if the diagnostic call reveals a budget or satisfaction concern beyond a usage/adoption fix",
+        "[Taylor Chen \u2014 Day 4-5] Deliver a concise 'Value Recap + Fix Plan' \u2014 a one-pager or short deck showing ROI realized to date, a clear remediation plan for the identified friction, and a commitment to a 30-day post-renewal check-in",
+        "[Taylor Chen + AE \u2014 Day 5-6] Loop in the Account Executive to align on renewal terms and confirm the commercial conversation is happening at the right stakeholder level, especially given the NPS 7 score indicating mild dissatisfaction",
+        "[Taylor Chen \u2014 Day 7] Confirm verbal or written renewal intent; if still uncommitted, escalate to VP-level outreach with a tailored retention offer or added support commitment"
+      ],
+      "owner": "Taylor Chen",
+      "timing": "Immediate \u2014 all steps must complete within 7 days given the June 18 renewal date is 12 days out"
+    },
+    {
+      "account_id": "A012",
+      "account_name": "Lumen Energy",
+      "priority": "P1",
+      "objective": "Resolve the permissions model confusion driving Lumen Energy's 8-ticket support surge and NPS 4 score, restore executive confidence, and secure renewal intent before the 2026-08-05 deadline \u2014 starting this week.",
+      "play": "Escalated Save: Support-to-Success Handoff with Executive Re-engagement",
+      "steps": [
+        "[CSM] Today: Review all 8 open/recent support tickets to identify if permissions issues are a recurring theme across the ticket set \u2014 map the blast radius before outreach.",
+        "[CSM] By EOD Day 1: Reach out directly to the Support Manager (last contact 2026-04-23) to acknowledge the permissions friction, confirm the permissions guide was delivered, and request a 30-min call this week to walk through it live \u2014 do not let the guide sit unread.",
+        "[CSM] Day 2: Conduct live permissions walkthrough session with Lumen Energy's admin/support manager \u2014 co-create a simplified role-based permissions map tailored to their org structure to eliminate recurring confusion.",
+        "[CSM + Account Executive] Day 3: Identify and contact an executive sponsor (VP or Director level) at Lumen Energy \u2014 acknowledge the support burden, present the remediation plan, and request a business review call within 2 weeks to reset the relationship above the ticket queue.",
+        "[CSM] Day 3-5: File an internal escalation with the Product/Support team flagging the permissions UX as a friction point for enterprise accounts, citing Lumen as the anchor case \u2014 this turns a single account fix into a systemic signal.",
+        "[CSM] Week 2: Deliver a tailored success plan highlighting the 261 active users and 118 key feature users as proof of adoption momentum \u2014 reframe the narrative from 'broken' to 'high-usage account with a fixable friction point.'",
+        "[CSM + AE] Week 3: Run an Executive Business Review with Lumen leadership \u2014 present ticket reduction progress, usage metrics, and roadmap alignment; introduce renewal conversation with a clear value story before the 60-day pressure window closes.",
+        "[CSM] Ongoing weekly: Track support ticket volume as the primary leading indicator \u2014 target reduction to fewer than 3 tickets in the next 30-day window as the measurable health recovery signal."
+      ],
+      "owner": "CSM",
+      "timing": "Initiate Day 1 this week (week of 2026-04-28); EBR completed no later than 2026-05-19; renewal conversation locked by 2026-06-05"
+    },
+    {
+      "account_id": "A004",
+      "account_name": "DeltaEd Services",
+      "priority": "P1",
+      "objective": "Stabilize DeltaEd Services within 7 days by identifying a new internal champion, diagnosing the root cause of the 40% user drop and champion departure, and securing a committed re-engagement plan before the account deteriorates beyond recovery ahead of the August 2026 renewal.",
+      "play": "At-Risk Champion Replacement + Usage Recovery Sprint",
+      "steps": [
+        "[CSM] Within 24h: Review all 5 support tickets from the last 30 days to identify recurring pain points and the names of any active contacts still engaging with the product \u2014 these are champion candidates.",
+        "[CSM] Within 24h: Cross-reference CRM and LinkedIn to identify who replaced the departed champion (new hiring manager, department head, or senior teacher/admin) and map any remaining power users (4 still active) to org chart.",
+        "[CSM] Day 2: Send a direct, personalized outreach email to the highest-ranking remaining contact acknowledging the transition, referencing specific usage data ('we noticed activity shifted significantly over the past two weeks'), and requesting a 30-minute call this week \u2014 frame it as a 'DeltaEd success review' not a check-in.",
+        "[CSM + AE] Day 3: Internal sync to align on red lines \u2014 minimum engagement threshold needed to justify renewal at $18k, any concessions available (e.g., onboarding support, temporary seat reduction, success milestone plan) to offer as stabilization incentives.",
+        "[CSM] Day 3-4: Conduct discovery call with new contact; diagnose champion departure impact, whether the remaining 15 active users are using core features or peripheral ones, and what drove power user drop from 10 to 4 \u2014 listen for budget, platform fatigue, or competing tool signals.",
+        "[CSM] Day 4-5: Based on call findings, deliver a tailored 30-day Recovery Plan doc: identify 2-3 high-value use cases relevant to the new stakeholder's goals, offer a dedicated re-onboarding session for the 4 remaining power users, and set measurable milestones (target: restore active users to 20+ within 30 days).",
+        "[CSM] Day 5: Schedule a formal Executive Business Review with the new stakeholder and their manager for week 3 \u2014 frame around ROI and outcomes achieved, not product features.",
+        "[CSM] Day 7: Internal status update to AE and VP CS: document whether a new champion is confirmed, whether a recovery plan is accepted, and flag if no response received \u2014 triggering escalation protocol if no meaningful contact is established."
+      ],
+      "owner": "CSM",
+      "timing": "Immediate \u2014 all critical steps within 7 days; full recovery plan delivered by Day 5; escalation decision checkpoint at Day 7"
+    },
+    {
+      "account_id": "A017",
+      "account_name": "Quartz Media",
+      "priority": "P1",
+      "objective": "Prevent churn and rebuild stakeholder confidence at Quartz Media before the July 22 renewal by identifying a new executive sponsor, resolving the 6 open support tickets, and restoring key feature adoption from 3 back toward pre-drop levels (7+) within 30 days.",
+      "play": "At-Risk Recovery: Champion Rebuild + Adoption Reset",
+      "steps": [
+        "[CSM] Within 48 hours: Review all 6 open support tickets with Support lead, identify root causes and escalate any blockers \u2014 prepare a clear resolution timeline to bring to Quartz stakeholders",
+        "[CSM] By April 16: Schedule executive stakeholder call with the Operations Manager and request they identify or nominate an executive sponsor \u2014 frame as a 'partnership reset' conversation, not a renewal pitch",
+        "[CSM + AE] By April 18: Prepare a tailored Business Review deck showing Quartz's original use case, current adoption gap (key feature users 7\u21923, active users 21\u219216), and a concrete 30-day recovery roadmap tied to their stated goal of rebuilding the use case",
+        "[CSM] April 18 call: Conduct the executive stakeholder session \u2014 present the recovery roadmap, assign a named Quartz owner for each action item, and confirm new internal champion or sponsor by end of call",
+        "[Support Lead] By April 21: Close or provide written resolution updates on all 6 tickets \u2014 CSM to share ticket resolution summary with Quartz Operations Manager directly",
+        "[CSM] By April 25: Run a focused 60-minute working session with the 3 remaining key feature users to diagnose abandonment reasons and co-create a re-onboarding plan targeting the 4 lapsed power users",
+        "[CSM] Weekly cadence starting April 28: Host 30-minute adoption check-ins with the new Quartz champion \u2014 track key feature user count and active user count weekly against recovery targets",
+        "[AE] By May 15: Once adoption signals stabilize (key users \u22655, NPS follow-up initiated), open a low-pressure renewal conversation anchored to demonstrated value recovery"
+      ],
+      "owner": "CSM",
+      "timing": "Immediate \u2014 first action within 48 hours; executive reset call by April 18; adoption recovery targets assessed by May 15 with renewal conversation contingent on stabilization"
+    }
+  ]
+}
